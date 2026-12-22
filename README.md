@@ -2,6 +2,8 @@
 
 > A modern terminal you'll love.
 
+![terminaste with Git history open on the left and a traffic chart and multiline command on the right](assets/terminaste-demo.png)
+
 terminaste brings a modern UX to the terminal. It has a visual, IDE-style input
 and turns commands and output into clear, parseable blocks. It is built in Rust
 with GPUI for native GPU rendering and a fast, responsive feel.

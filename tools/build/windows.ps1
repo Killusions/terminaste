@@ -15,6 +15,7 @@ New-Item -ItemType Directory -Force -Path (Join-Path $DistDir "assets") | Out-Nu
 Copy-Item $BinPath (Join-Path $DistDir "bin/terminaste.exe")
 Copy-Item (Join-Path $RootDir "LICENSE") (Join-Path $DistDir "LICENSE")
 Copy-Item (Join-Path $RootDir "README.md") (Join-Path $DistDir "README.md")
+Copy-Item (Join-Path $RootDir "assets/terminaste-demo.png") (Join-Path $DistDir "assets/terminaste-demo.png")
 Copy-Item (Join-Path $RootDir "assets/settings.schema.json") (Join-Path $DistDir "assets/settings.schema.json")
 Copy-Item (Join-Path $RootDir "assets/icon.png") (Join-Path $DistDir "assets/icon.png")
 Copy-Item -Recurse (Join-Path $RootDir "assets/icons") (Join-Path $DistDir "assets/icons")

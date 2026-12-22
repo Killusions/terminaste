@@ -9,7 +9,7 @@ CHECKSUM="$ARCHIVE.sha256"
 
 sh "$ROOT_DIR/tools/build/macos"
 tar -czf "$ARCHIVE" -C "$ROOT_DIR/dist/terminaste-macos" \
-  terminaste.app LICENSE README.md THIRD-PARTY-LICENSES.md dependency-manifest.json
+  terminaste.app LICENSE README.md assets/terminaste-demo.png THIRD-PARTY-LICENSES.md dependency-manifest.json
 (cd "$ROOT_DIR/dist" && shasum -a 256 "$(basename "$ARCHIVE")") > "$CHECKSUM"
 
 printf 'Packaged terminaste %s for macOS %s\n' "$VERSION" "$ARCH"
