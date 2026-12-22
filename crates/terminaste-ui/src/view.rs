@@ -931,10 +931,9 @@ impl TerminalWindow {
                 .child(div().flex_1().min_w_0().text_ellipsis().child(title))
                 .when(tab_width >= 44., |tab| {
                     tab.child(
-                        button("close-tab", "×", theme)
+                        icon_button("close-tab", HeaderIcon::Close, theme)
                             .w(px(16.))
                             .h(px(20.))
-                            .text_size(px(15.))
                             .on_mouse_down(
                                 MouseButton::Left,
                                 cx.listener(move |this, _, _, cx| {
@@ -980,9 +979,8 @@ impl TerminalWindow {
                     })),
             )
             .child(
-                button("new-tab", "+", theme)
+                icon_button("new-tab", HeaderIcon::New, theme)
                     .w(px(24.))
-                    .text_size(px(18.))
                     .on_click(
                         cx.listener(|this, _, window, cx| {
                             this.dispatch(Action::NewTab, window, cx)
@@ -990,17 +988,15 @@ impl TerminalWindow {
                     ),
             )
             .child(
-                button("actions", "≡", theme)
+                icon_button("actions", HeaderIcon::Menu, theme)
                     .w(px(24.))
-                    .text_size(px(17.))
                     .on_click(cx.listener(|this, _, window, cx| {
                         this.dispatch(Action::CommandPalette, window, cx)
                     })),
             )
             .child(
-                button("settings", "⚙", theme)
+                icon_button("settings", HeaderIcon::Settings, theme)
                     .w(px(24.))
-                    .text_size(px(15.))
                     .on_click(cx.listener(|this, _, window, cx| {
                         this.dispatch(Action::Settings, window, cx)
                     })),
@@ -2303,6 +2299,77 @@ fn button(
     label: impl Into<SharedString>,
     theme: TerminasteTheme,
 ) -> gpui::Stateful<gpui::Div> {
+    button_base(id, theme).child(label.into())
+}
+
+enum HeaderIcon {
+    Close,
+    New,
+    Menu,
+    Settings,
+}
+
+fn icon_button(
+    id: &'static str,
+    icon: HeaderIcon,
+    theme: TerminasteTheme,
+) -> gpui::Stateful<gpui::Div> {
+    button_base(id, theme).flex_shrink_0().child(
+        canvas(
+            |_, _, _| (),
+            move |bounds, _, window, _| {
+                let center = bounds.center();
+                let at = |x, y| center + point(px(x), px(y));
+                let mut path = gpui::PathBuilder::stroke(px(1.5));
+                match icon {
+                    HeaderIcon::Close => {
+                        path.move_to(at(-3., -3.));
+                        path.line_to(at(3., 3.));
+                        path.move_to(at(-3., 3.));
+                        path.line_to(at(3., -3.));
+                    }
+                    HeaderIcon::New => {
+                        path.move_to(at(-5., 0.));
+                        path.line_to(at(5., 0.));
+                        path.move_to(at(0., -5.));
+                        path.line_to(at(0., 5.));
+                    }
+                    HeaderIcon::Menu => {
+                        for y in [-3.5, 0., 3.5] {
+                            path.move_to(at(-5., y));
+                            path.line_to(at(5., y));
+                        }
+                    }
+                    HeaderIcon::Settings => {
+                        for ring in [false, true] {
+                            let points = std::array::from_fn::<_, 32, _>(|i| {
+                                let angle = (i as f32 - 0.5) * std::f32::consts::TAU / 32.;
+                                let radius = if ring {
+                                    2.
+                                } else if i % 4 < 2 {
+                                    6.
+                                } else {
+                                    4.6
+                                };
+                                at(radius * angle.cos(), radius * angle.sin())
+                            });
+                            path.add_polygon(&points, true);
+                        }
+                    }
+                }
+                if let Ok(path) = path.build() {
+                    window.paint_path(path, theme.text);
+                }
+            },
+        )
+        .size(px(16.)),
+    )
+}
+
+fn button_base(
+    id: impl Into<gpui::ElementId>,
+    theme: TerminasteTheme,
+) -> gpui::Stateful<gpui::Div> {
     div()
         .id(id)
         .flex()
@@ -2313,7 +2380,6 @@ fn button(
         .text_color(theme.text)
         .cursor_pointer()
         .hover(move |style| style.bg(theme.surface_high))
-        .child(label.into())
 }
 
 impl Render for TerminalWindow {
