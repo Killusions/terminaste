@@ -16,7 +16,7 @@ fn main() {
         let bounds = app.window_bounds().unwrap_or_else(|| {
             WindowBounds::Windowed(Bounds::centered(None, size(px(1180.), px(760.)), cx))
         });
-        cx.open_window(
+        let window = cx.open_window(
             WindowOptions {
                 window_bounds: Some(bounds),
                 window_min_size: Some(size(px(160.), px(160.))),
@@ -27,14 +27,17 @@ fn main() {
                 ..Default::default()
             },
             |window, cx| cx.new(|cx| TerminalWindow::new(app, window, cx)),
-        )
-        .expect("could not open terminal window");
+        );
+        cx.spawn(async move |cx| {
+            window.await.expect("could not open terminal window");
+            cx.update(|cx| cx.activate(true));
+        })
+        .detach();
         cx.on_window_closed(|cx, _| {
             if cx.windows().is_empty() {
                 cx.quit();
             }
         })
         .detach();
-        cx.activate(true);
     });
 }

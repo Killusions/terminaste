@@ -12,39 +12,40 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | accesskit_windows | 0.34.0 | registry+https://github.com/rust-lang/crates.io-index | 106c2b961215864d1c2e703ee63269c25c4e80a577ffb2c1017b9c17dcdf83a1 |
 | addr2line | 0.27.1 | registry+https://github.com/rust-lang/crates.io-index | e567177890eb1617b1f774005b66b26b2377afd138a2ca37aae7d8f0c81429d4 |
 | adler2 | 2.0.1 | registry+https://github.com/rust-lang/crates.io-index | 320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa |
-| aes | 0.8.4 | registry+https://github.com/rust-lang/crates.io-index | b169f7a6d4742236a0a00c541b845991d0ac43e546831af1249753ab4c3aa3a0 |
-| ahash | 0.8.14 | registry+https://github.com/rust-lang/crates.io-index | 54dae3d1d7b8956f3506c4e999a74e77f932a59153ccf38ab8cf96db74bb9dc0 |
+| aes | 0.9.4 | registry+https://github.com/rust-lang/crates.io-index | fc0fc36d7440d015b45468ba08a21e80e056ebbd014c611c6298bb7503e04bd1 |
+| ahash | 0.8.17 | registry+https://github.com/rust-lang/crates.io-index | ee2b2e91eb5db869ce567ad25f44ac14e1e3d1017d9866214b4314c108909860 |
 | aho-corasick | 1.1.5 | registry+https://github.com/rust-lang/crates.io-index | c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba |
 | aligned | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | ee4508988c62edf04abd8d92897fca0c2995d907ce1dfeaf369dac3716a40685 |
 | aligned-vec | 0.6.4 | registry+https://github.com/rust-lang/crates.io-index | dc890384c8602f339876ded803c97ad529f3842aba97f6392b3dba0dd171769b |
 | allocator-api2 | 0.2.22 | registry+https://github.com/rust-lang/crates.io-index | 57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014 |
-| android_system_properties | 0.1.6 | registry+https://github.com/rust-lang/crates.io-index | ae221649c9976a6f6c56ae1facf410f3ddb33cc661c4b7b61020a912d4237fbc |
+| android_system_properties | 0.1.7 | registry+https://github.com/rust-lang/crates.io-index | 204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f |
 | anyhow | 1.0.105 | registry+https://github.com/rust-lang/crates.io-index | 2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902 |
 | arbitrary | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index | 3bc62ac97cc33321f50863d514c3bc38a453947a8f9e781137e47c7401020aed |
 | arg_enum_proc_macro | 0.3.4 | registry+https://github.com/rust-lang/crates.io-index | 0ae92a5119aa49cdbcf6b9f893fe4e1d98b04ccbf82ee0584ad948a44a734dea |
 | arrayref | 0.3.9 | registry+https://github.com/rust-lang/crates.io-index | 76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb |
-| arrayvec | 0.7.8 | registry+https://github.com/rust-lang/crates.io-index | d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56 |
+| arrayvec | 0.7.9 | registry+https://github.com/rust-lang/crates.io-index | 47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d |
 | as-raw-xcb-connection | 1.0.1 | registry+https://github.com/rust-lang/crates.io-index | 175571dd1d178ced59193a6fc02dde1b972eb0bc56c892cde9beeceac5bf0f6b |
 | as-slice | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index | 516b6b4f0e40d50dcda9365d53964ec74560ad4284da2e7fc97122cd83174516 |
 | ash | 0.38.0+1.3.281 | registry+https://github.com/rust-lang/crates.io-index | 0bb44936d800fea8f016d7f2311c6a4f97aebd5dc86f09906139ec848cf3a46f |
 | ashpd | 0.13.13 | registry+https://github.com/rust-lang/crates.io-index | fb8421aaa9644a5faf26735f258b669b15f063313ef8f8e2bdb28912a1a6f111 |
+| ashpd | 0.14.3 | registry+https://github.com/rust-lang/crates.io-index | b60a01f4fbcba6a522ec4d285893bd0ce36f5987a8b3bf636e6aeb2d2acdf8ac |
 | async-broadcast | 0.7.2 | registry+https://github.com/rust-lang/crates.io-index | 435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532 |
 | async-channel | 2.5.0 | registry+https://github.com/rust-lang/crates.io-index | 924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2 |
 | async-executor | 1.14.1 | registry+https://github.com/rust-lang/crates.io-index | f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37 |
-| async-fs | 2.2.0 | registry+https://github.com/rust-lang/crates.io-index | 8034a681df4aed8b8edbd7fbe472401ecf009251c8b40556b304567052e294c5 |
-| async-io | 2.6.0 | registry+https://github.com/rust-lang/crates.io-index | 456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc |
+| async-fs | 2.3.0 | registry+https://github.com/rust-lang/crates.io-index | 2f319ad0f5af5f8636ef319f7402fabb05ebb7aedcefe74dc62364280c24a7a6 |
+| async-io | 2.7.0 | registry+https://github.com/rust-lang/crates.io-index | a2e652d45e3db18e801f4895dee115f87caeffee0b3b991606756c2c8a950087 |
 | async-lock | 3.5.0 | registry+https://github.com/rust-lang/crates.io-index | 0876700b0d007ad25d5508865a4259c3af9af6d296bf663a0d586d0bc3369f6f |
 | async-net | 2.0.0 | registry+https://github.com/rust-lang/crates.io-index | b948000fad4873c1c9339d60f2623323a0cfd3816e5181033c6a5cb68b2accf7 |
-| async-process | 2.5.0 | registry+https://github.com/rust-lang/crates.io-index | fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75 |
+| async-process | 2.6.0 | registry+https://github.com/rust-lang/crates.io-index | 9d70bec07044e0c42fcd4189783da1f378c3664e63145570fe43599b76a7dfba |
 | async-recursion | 1.2.0 | registry+https://github.com/rust-lang/crates.io-index | 4f8abc12baad266b1c8cec146854c195b5864b4221d4b2ca7296a7ae82d9e451 |
-| async-signal | 0.2.14 | registry+https://github.com/rust-lang/crates.io-index | 52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485 |
-| async-task | 4.7.1 | registry+https://github.com/rust-lang/crates.io-index | 8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de |
+| async-signal | 0.2.15 | registry+https://github.com/rust-lang/crates.io-index | 779776577c3b472c39320a898d999b19e3d31f416bfb5818df71c2f50dc5b17b |
+| async-task | 4.8.0 | registry+https://github.com/rust-lang/crates.io-index | ba73fde82d895a41b0f864a3657264424d9804474e343edc5ca2a4a804218736 |
 | async-trait | 0.1.92 | registry+https://github.com/rust-lang/crates.io-index | 82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667 |
 | atomic-waker | 1.1.2 | registry+https://github.com/rust-lang/crates.io-index | 1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0 |
 | atspi | 0.29.0 | registry+https://github.com/rust-lang/crates.io-index | c77886257be21c9cd89a4ae7e64860c6f0eefca799bb79127913052bd0eefb3d |
 | atspi-common | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | 20c5617155740c98003016429ad13fe43ce7a77b007479350a9f8bf95a29f63d |
 | atspi-proxies | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | 2230e48787ed3eb4088996eab66a32ca20c0b67bbd4fd6cdfe79f04f1f04c9fc |
-| autocfg | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index | f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53 |
+| autocfg | 1.5.2 | registry+https://github.com/rust-lang/crates.io-index | 107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c |
 | av-scenechange | 0.14.1 | registry+https://github.com/rust-lang/crates.io-index | 0f321d77c20e19b92c39e7471cf986812cbb46659d2af674adc4331ef3f18394 |
 | av1-grain | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index | 8cfddb07216410377231960af4fcab838eaa12e013417781b78bd95ee22077f8 |
 | avif-serialize | 0.8.9 | registry+https://github.com/rust-lang/crates.io-index | e7178fe5f7d460b13895ebb9dcb28a3a6216d2df2574a0806cb51b555d297f38 |
@@ -56,8 +57,8 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | bitflags | 1.3.2 | registry+https://github.com/rust-lang/crates.io-index | bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a |
 | bitflags | 2.13.2 | registry+https://github.com/rust-lang/crates.io-index | 3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06 |
 | bitstream-io | 4.10.0 | registry+https://github.com/rust-lang/crates.io-index | 7eff00be299a18769011411c9def0d827e8f2d7bf0c3dbf53633147a8867fd1f |
-| block-buffer | 0.10.4 | registry+https://github.com/rust-lang/crates.io-index | 3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71 |
-| block-padding | 0.3.3 | registry+https://github.com/rust-lang/crates.io-index | a8894febbff9f758034a5b8e12d87918f56dfc64a8e1fe757d65e29041538d93 |
+| block-buffer | 0.12.3 | registry+https://github.com/rust-lang/crates.io-index | 43e7eabd7bc4da18c621ff9b7b3c6709f373bc4894616cdc37a72d4cf98b5e88 |
+| block-padding | 0.4.2 | registry+https://github.com/rust-lang/crates.io-index | 710f1dd022ef4e93f8a438b4ba958de7f64308434fa6a87104481645cc30068b |
 | block2 | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index | 2c132eebf10f5cad5289222520a4a058514204aed6d791f1cf4fe8088b82d15f |
 | block2 | 0.6.2 | registry+https://github.com/rust-lang/crates.io-index | cdeb9d870516001442e364c5220d3574d2da8dc765554b4a617230d33fa58ef5 |
 | blocking | 1.7.0 | registry+https://github.com/rust-lang/crates.io-index | a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa |
@@ -65,24 +66,24 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | bumpalo | 3.20.4 | registry+https://github.com/rust-lang/crates.io-index | 87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db |
 | bytemuck | 1.25.2 | registry+https://github.com/rust-lang/crates.io-index | 95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797 |
 | bytemuck_derive | 1.12.1 | registry+https://github.com/rust-lang/crates.io-index | 6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c |
-| byteorder | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index | 1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b |
+| byteorder | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index | 34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816 |
 | byteorder-lite | 0.1.0 | registry+https://github.com/rust-lang/crates.io-index | 8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495 |
 | bytes | 1.12.2 | registry+https://github.com/rust-lang/crates.io-index | 776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c |
 | calloop | 0.14.5 | registry+https://github.com/rust-lang/crates.io-index | 43b32313e937c8721c9d17ee9bf60699a6402b4b7c2cb6ac1bee0ffcaa4b4e5e |
-| calloop-wayland-source | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | 138efcf0940a02ebf0cc8d1eff41a1682a46b431630f4c52450d6265876021fa |
-| cbc | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index | 26b52a9543ae338f279b96b0b9fed9c8093744685043739079ce85cd58f289a6 |
+| calloop-wayland-source | 0.4.2 | registry+https://github.com/rust-lang/crates.io-index | 7a880c6498e560cfad23e5a13ef48fcbc3a30839df17a421c5d265c4d9458e26 |
+| cbc | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index | ce2dc9ee5f88d11e0beb842c88b33c8a5cf0d1329c4b19494af42b07dbfe8896 |
 | cbindgen | 0.28.0 | registry+https://github.com/rust-lang/crates.io-index | eadd868a2ce9ca38de7eeafdcec9c7065ef89b42b32f0839278d55f35c54d1ff |
-| cc | 1.11.3 | registry+https://github.com/rust-lang/crates.io-index | 02f0e023adb368345ce0ca6cdfc0f24a06554468d0e8503e14a0841de79bfa69 |
+| cc | 1.15.0 | registry+https://github.com/rust-lang/crates.io-index | 6bcc41d6ea6a5a81790848dd0b869637a838ca83a3947105d9d9e415cb25f915 |
 | cfg-if | 1.0.5 | registry+https://github.com/rust-lang/crates.io-index | 4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600 |
 | cfg_aliases | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | fd16c4719339c4530435d38e511904438d07cce7950afa3718a84ac36c10e89e |
 | cfg_aliases | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index | f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527 |
-| chrono | 0.4.45 | registry+https://github.com/rust-lang/crates.io-index | 1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327 |
-| cipher | 0.4.4 | registry+https://github.com/rust-lang/crates.io-index | 773f3b9af64447d2ce9850330c473515014aa235e6a783b02db81ff39e4a3dad |
+| cipher | 0.5.3 | registry+https://github.com/rust-lang/crates.io-index | 45b4c992923b8e9b6bbf40cbc26a6e531c07c128d8baf2ec9ff67fddbfaf88b5 |
+| cmov | 0.5.4 | registry+https://github.com/rust-lang/crates.io-index | 0c9ea0ac24bc397ab3c98583a3c9ba74fa56b09a4449bbe172b9b1ddb016027a |
 | codespan-reporting | 0.13.1 | registry+https://github.com/rust-lang/crates.io-index | af491d569909a7e4dee0ad7db7f5341fef5c614d5b8ec8cf765732aba3cff681 |
-| collections | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
 | color_quant | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 3d7b894f5411737b7867f4827955924d7c254fc9f4d91a6aad6b097804b1018b |
 | concurrent-queue | 2.5.0 | registry+https://github.com/rust-lang/crates.io-index | 4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973 |
 | console_error_panic_hook | 0.1.7 | registry+https://github.com/rust-lang/crates.io-index | a06aeb73f470f66dcdbf7223caeebb85984942f22f1adb2a088cf9668146bbbc |
+| const-oid | 0.10.3 | registry+https://github.com/rust-lang/crates.io-index | be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a |
 | const-random | 0.1.20 | registry+https://github.com/rust-lang/crates.io-index | d38d4bb3e79c716fd0330d8da84171b0135e59e01076e99f22b75a64c56e952c |
 | const-random-macro | 0.1.18 | registry+https://github.com/rust-lang/crates.io-index | d66bb491e9fc48cb3fed9d57df886880a751d540d645ebc86b6d9d35b8fa8457 |
 | convert_case | 0.10.0 | registry+https://github.com/rust-lang/crates.io-index | 633458d4ef8c78b72454de2d54fd6ab2e60f9e02be22f3c6104cdc8a4e0fceb9 |
@@ -94,21 +95,23 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | core_detect | 1.0.0 | registry+https://github.com/rust-lang/crates.io-index | 7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48 |
 | core_maths | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | 77745e017f5edba1a9c1d854f6f3a52dac8a12dd5af5d2f54aecf61e43d80d30 |
 | cosmic-text | 0.19.0 | registry+https://github.com/rust-lang/crates.io-index | be17b688510d934ce13f48a2beba700e11583e281e0fda99c22bb256a14eda73 |
-| cpufeatures | 0.2.17 | registry+https://github.com/rust-lang/crates.io-index | 59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280 |
+| cpubits | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | 15b85f9c39137c3a891689859392b1bd49812121d0d61c9caf00d46ed5ce06ae |
+| cpufeatures | 0.3.2 | registry+https://github.com/rust-lang/crates.io-index | 792875f53bfca91efff5671af88fdc4e2522c9f2252002f23045316c3aaaba4f |
 | crc32fast | 1.5.6 | registry+https://github.com/rust-lang/crates.io-index | fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945 |
 | crossbeam-channel | 0.5.17 | registry+https://github.com/rust-lang/crates.io-index | 98b0cc327b5bc766e7fda9c9260cc0fa81b43a8e240440422dff70788e3f9ef1 |
 | crossbeam-deque | 0.8.8 | registry+https://github.com/rust-lang/crates.io-index | 622f3fc73690be383c7214310406f28a90e6edeadc3cea882f9d71e495b9711a |
 | crossbeam-epoch | 0.9.21 | registry+https://github.com/rust-lang/crates.io-index | dc74980687109a3b14c72fd458107bf0baa1da1a1a805e178d15501ba9b86d9d |
 | crossbeam-utils | 0.8.23 | registry+https://github.com/rust-lang/crates.io-index | a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6 |
 | crunchy | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index | 460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5 |
-| crypto-common | 0.1.7 | registry+https://github.com/rust-lang/crates.io-index | 78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a |
-| ctor | 1.0.14 | registry+https://github.com/rust-lang/crates.io-index | ea691ed9f36489d087419b8b2ba3ef27d89621380b4178c73e2445a379e4e0f4 |
+| crypto-common | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index | ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453 |
+| ctor | 1.0.15 | registry+https://github.com/rust-lang/crates.io-index | 634fddd2efdd9320b175eef51a91fa8c787e76f8f848024daf372cf4fd286392 |
+| ctutils | 0.4.9 | registry+https://github.com/rust-lang/crates.io-index | 46e5308b8efe0682b61acf9a49226e64aadfad52dfe9d6e21566550b0bc3ae13 |
 | data-url | 0.3.2 | registry+https://github.com/rust-lang/crates.io-index | be1e0bca6c3637f992fc1cc7cbc52a78c1ef6db076dbf1059c4323d6a2048376 |
 | deranged | 0.5.9 | registry+https://github.com/rust-lang/crates.io-index | 9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e |
 | derive_more | 2.1.1 | registry+https://github.com/rust-lang/crates.io-index | d751e9e49156b02b44f9c1815bcb94b984cdcc4396ecc32521c739452808b134 |
 | derive_more-impl | 2.1.1 | registry+https://github.com/rust-lang/crates.io-index | 799a97264921d8623a957f6c3b9011f3b5492f557bbb7a5a19b7fa6d06ba8dcb |
-| derive_refineable | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| digest | 0.10.7 | registry+https://github.com/rust-lang/crates.io-index | 9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292 |
+| derive_refineable | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| digest | 0.11.3 | registry+https://github.com/rust-lang/crates.io-index | f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2 |
 | directories | 6.0.0 | registry+https://github.com/rust-lang/crates.io-index | 16f5094c54661b38d03bd7e50df373292118db60b585c08a411c6d840017fe7d |
 | dirs | 6.0.0 | registry+https://github.com/rust-lang/crates.io-index | c3e8aa94d75141228480295a7d0e7feb620b1a5ad9f12bc40be62411e38cce4e |
 | dirs-sys | 0.5.0 | registry+https://github.com/rust-lang/crates.io-index | e01a3366d27ee9890022452ee61b2b63a67e6f13f58900b651ff5665f0bb1fab |
@@ -140,7 +143,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | fax | 0.2.7 | registry+https://github.com/rust-lang/crates.io-index | caf1079563223d5d59d83c85886a56e586cfd5c1a26292e971a0fa266531ac5a |
 | fdeflate | 0.3.7 | registry+https://github.com/rust-lang/crates.io-index | 1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c |
 | filedescriptor | 0.8.3 | registry+https://github.com/rust-lang/crates.io-index | e40758ed24c9b2eeb76c35fb0aebc66c626084edd827e07e1552279814c6682d |
-| find-msvc-tools | 0.1.15 | registry+https://github.com/rust-lang/crates.io-index | 1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48 |
+| find-msvc-tools | 0.1.18 | registry+https://github.com/rust-lang/crates.io-index | 4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1 |
 | flate2 | 1.1.11 | registry+https://github.com/rust-lang/crates.io-index | 626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4 |
 | float-cmp | 0.9.0 | registry+https://github.com/rust-lang/crates.io-index | 98de4bbd547a563b716d8dfa9aad1cb19bfab00f4fa09a6a4ed21dbcf44ce9c4 |
 | float-ord | 0.3.2 | registry+https://github.com/rust-lang/crates.io-index | 8ce81f49ae8a0482e4c55ea62ebbd7e5a686af544c00b9d090bba3ff9be97b3d |
@@ -148,7 +151,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | foldhash | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index | 77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb |
 | font-types | 0.11.3 | registry+https://github.com/rust-lang/crates.io-index | 5b38ad915f6dadd993ced50848a8291a543bd41ca62bc10740d5e64e2ab4cfd7 |
 | font-types | 0.12.7 | registry+https://github.com/rust-lang/crates.io-index | 835ae9d781464a79026cde387f9cbc650c9a4909d7cf7e658b127e3c35d2f35d |
-| fontconfig-parser | 0.5.8 | registry+https://github.com/rust-lang/crates.io-index | bbc773e24e02d4ddd8395fd30dc147524273a83e54e0f312d986ea30de5f5646 |
+| fontconfig-parser | 0.5.9 | registry+https://github.com/rust-lang/crates.io-index | 371ed091fc542446597d799cc6fe2839f763edd49b89208b4cad2973674452dd |
 | fontdb | 0.23.0 | registry+https://github.com/rust-lang/crates.io-index | 457e789b3d1202543297a350643cf459f836cade38934e7a4cf6a39e7cde2905 |
 | fontdb | 0.24.0 | registry+https://github.com/rust-lang/crates.io-index | 2660c5e9157bf76d2db1294e4a9feba604ef610819a3b591088d0d8392a3290f |
 | foreign-types | 0.5.0 | registry+https://github.com/rust-lang/crates.io-index | d737d9aa519fb7b749cbc3b962edcf310a8dd1f4b67c91c4f83975dbdd17d965 |
@@ -161,34 +164,34 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | futures-core | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e |
 | futures-executor | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432 |
 | futures-io | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed |
-| futures-lite | 2.6.1 | registry+https://github.com/rust-lang/crates.io-index | f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad |
+| futures-lite | 2.7.0 | registry+https://github.com/rust-lang/crates.io-index | 28aadd44bf60a243dd4f49b467a5ff30fee9e4dbaed326795d433ffa8a561730 |
 | futures-macro | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44 |
 | futures-sink | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d |
 | futures-task | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd |
 | futures-util | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | 0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc |
-| generic-array | 0.14.7 | registry+https://github.com/rust-lang/crates.io-index | 85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a |
 | gethostname | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 1bd49230192a3797a9a4d6abe9b3eed6f7fa4c8a8a4947977c6f80025f92cbd8 |
 | getrandom | 0.2.17 | registry+https://github.com/rust-lang/crates.io-index | ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0 |
 | getrandom | 0.3.4 | registry+https://github.com/rust-lang/crates.io-index | 899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd |
-| getrandom | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | 300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099 |
+| getrandom | 0.4.4 | registry+https://github.com/rust-lang/crates.io-index | 5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f |
 | gif | 0.14.2 | registry+https://github.com/rust-lang/crates.io-index | ee8cfcc411d9adbbaba82fb72661cc1bcca13e8bba98b364e62b2dba8f960159 |
-| gimli | 0.34.0 | registry+https://github.com/rust-lang/crates.io-index | 1033caf0b349c518623b5396bfb2cf0bddf44f0306d543a250e5743297aafd10 |
+| gimli | 0.34.1 | registry+https://github.com/rust-lang/crates.io-index | 2b83c778dfa203a4d6e56e6669997027f9ff599f84068cb77b1384f4f2a6628b |
 | gl_generator | 0.14.0 | registry+https://github.com/rust-lang/crates.io-index | 1a95dfc23a2b4a9a2f5ab41d194f8bfda3cabec42af4e39f08c339eb2a0c124d |
 | glow | 0.18.0 | registry+https://github.com/rust-lang/crates.io-index | 263218b0ba2b0715c3370fb04674f5f8aa331594b521c94ff0a8e4a8472d1386 |
 | glutin_wgl_sys | 0.6.1 | registry+https://github.com/rust-lang/crates.io-index | 2c4ee00b289aba7a9e5306d57c2d05499b2e5dc427f84ac708bd2c090212cf3e |
 | gpu-allocator | 0.28.0 | registry+https://github.com/rust-lang/crates.io-index | 51255ea7cfaadb6c5f1528d43e92a82acb2b96c43365989a28b2d44ee38f8795 |
-| gpui | 0.2.2 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_apple | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_ios | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_linux | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_macos | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_macros | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_platform | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_shared_string | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_util | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_web | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_wgpu | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| gpui_windows | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
+| gpui | 0.2.2 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_apple | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_d3d11 | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_ios | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_linux | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_macos | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_macros | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_platform | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_shared_string | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_util | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_web | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_wgpu | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| gpui_windows | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
 | half | 2.7.1 | registry+https://github.com/rust-lang/crates.io-index | 6ea2d84b969582b4b1864a92dc5d27cd2b77b622a8d79306834f1be5ba20d84b |
 | harfrust | 0.12.0 | registry+https://github.com/rust-lang/crates.io-index | c03d949a14aa089bbb282f7dd76a498a7f684428e4257202efc119ec010376f9 |
 | harfrust | 0.5.2 | registry+https://github.com/rust-lang/crates.io-index | 9da2e5ae821f6e96664977bf974d6d6a2d6682f9ccee23e62ec1d134246845f9 |
@@ -201,13 +204,12 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | heck | 0.5.0 | registry+https://github.com/rust-lang/crates.io-index | 2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea |
 | hermit-abi | 0.5.3 | registry+https://github.com/rust-lang/crates.io-index | e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284 |
 | hex | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | 7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70 |
-| hkdf | 0.12.4 | registry+https://github.com/rust-lang/crates.io-index | 7b5f8eb2ad728638ea2c7d47a21db23b7b58a72ed6a38256b8a1849f15fbbdf7 |
-| hmac | 0.12.1 | registry+https://github.com/rust-lang/crates.io-index | 6c49c37c09c17a53d937dfbb742eb3a961d65a994e6bcdcf37e7399d0cc8ab5e |
-| http | 1.5.0 | registry+https://github.com/rust-lang/crates.io-index | 918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0 |
+| hkdf | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | 4aaa26c720c68b866f2c96ef5c1264b3e6f473fe5d4ce61cd44bbe913e553018 |
+| hmac | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | 6303bc9732ae41b04cb554b844a762b4115a61bfaa81e3e83050991eeb56863f |
+| http | 1.6.0 | registry+https://github.com/rust-lang/crates.io-index | a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05 |
 | http-body | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c |
-| http_client | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| iana-time-zone | 0.1.65 | registry+https://github.com/rust-lang/crates.io-index | e31bc9ad994ba00e440a8aa5c9ef0ec67d5cb5e5cb0cc7f8b744a35b389cc470 |
-| iana-time-zone-haiku | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index | f31827a206f56af32e590ba56d5d2d085f558508192593743f16b2306495269f |
+| http_client | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
+| hybrid-array | 0.4.16 | registry+https://github.com/rust-lang/crates.io-index | bddab54b28b8a2c2c8b5c976a5a325b3f166910cf5b0f64f0a415e9317072a89 |
 | icu_collections | 2.4.0 | registry+https://github.com/rust-lang/crates.io-index | fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd |
 | icu_locale_core | 2.4.0 | registry+https://github.com/rust-lang/crates.io-index | 25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0 |
 | icu_locale_fallback | 2.4.0 | registry+https://github.com/rust-lang/crates.io-index | 406e9ae5b95d8aa37db6293405931b766a6172d1848daee22d70eb44aa78a43c |
@@ -222,35 +224,40 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | idna | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de |
 | idna_adapter | 1.2.2 | registry+https://github.com/rust-lang/crates.io-index | cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714 |
 | image | 0.25.10 | registry+https://github.com/rust-lang/crates.io-index | 85ab80394333c02fe689eaf900ab500fbd0c2213da414687ebf995a65d5a6104 |
-| image-webp | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index | 525e9ff3e1a4be2fbea1fdf0e98686a6d98b4d8f937e1bf7402245af1909e8c3 |
+| image-webp | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index | 7c8d2831f3eb9706eeac62164959a288f12c047a3c53b353c6c00d5d60eb5c7f |
 | imagesize | 0.15.0 | registry+https://github.com/rust-lang/crates.io-index | 65b27460c2c92b037f3f94c538ed9a3342f3fdf923606781629ccb35f82d042a |
 | imgref | 1.12.3 | registry+https://github.com/rust-lang/crates.io-index | 6e44b0a4eaa4c82f441d50a963f2d5f05a787240aeee097597033e72accfd22f |
-| indexmap | 2.14.2 | registry+https://github.com/rust-lang/crates.io-index | cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855 |
-| inout | 0.1.4 | registry+https://github.com/rust-lang/crates.io-index | 879f10e63c20629ecabbb64a8010319738c66a5cd0c29b02d63d272b03751d01 |
+| indexmap | 2.15.0 | registry+https://github.com/rust-lang/crates.io-index | 79f7d9f3c5adb32b20c91a75e49ba642d67cf8a0c3df7432e685f2bfefa14b78 |
+| inout | 0.2.6 | registry+https://github.com/rust-lang/crates.io-index | 3a580c13f0ffc335ef42dd3f6b1a41b726051c5e1656d9a3aa6fddb3c5dfbbf9 |
 | interpolate_name | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index | c34819042dc3d3971c46c2190835914dfbe0c3c13f61449b2997f4e9722dfa60 |
-| inventory | 0.3.25 | registry+https://github.com/rust-lang/crates.io-index | 6928282826c822ad91bf1c9a1cb90a30ba1c26770749929b4656cd6be829cd7c |
+| inventory | 0.3.27 | registry+https://github.com/rust-lang/crates.io-index | 5e1441be27a32db5bbd5cc938e6f105fb6b3b89a00b89640c85faed43d1287fe |
 | is-docker | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index | 928bae27f42bc99b60d9ac7334e3a21d10ad8f1835a4e12ec3ec0464765ed1b3 |
 | is-wsl | 0.4.0 | registry+https://github.com/rust-lang/crates.io-index | 173609498df190136aa7dea1a91db051746d339e18476eed5ca40521f02d7aa5 |
 | itertools | 0.14.0 | registry+https://github.com/rust-lang/crates.io-index | 2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285 |
 | itoa | 1.0.19 | registry+https://github.com/rust-lang/crates.io-index | 3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4 |
+| jiff | 0.2.46 | registry+https://github.com/rust-lang/crates.io-index | 175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f |
+| jiff-core | 0.1.8 | registry+https://github.com/rust-lang/crates.io-index | e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b |
+| jiff-static | 0.2.46 | registry+https://github.com/rust-lang/crates.io-index | c7b1af7547d47354bc438d797e3854601bde8f8d185780c5ba4ab27afa54f1ba |
+| jiff-tzdb | 0.1.10 | registry+https://github.com/rust-lang/crates.io-index | 0980fca2cc272465bd60e82397607ba9f33add9e48defd77923301bbd03808f2 |
+| jiff-tzdb-platform | 0.1.3 | registry+https://github.com/rust-lang/crates.io-index | 875a5a69ac2bab1a891711cf5eccbec1ce0341ea805560dcd90b7a2e925132e8 |
 | jni-sys | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index | 41a652e1f9b6e0275df1f15b32661cf0d4b78d4d87ddec5e0c3c20f097433258 |
 | jni-sys | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | c6377a88cb3910bee9b0fa88d4f42e1d2da8e79915598f65fb0c7ee14c878af2 |
 | jni-sys-macros | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | 38c0b942f458fe50cdac086d2f946512305e5631e720728f2a61aabcd47a6264 |
-| jobserver | 0.1.35 | registry+https://github.com/rust-lang/crates.io-index | 1c00acbd29eabad4a2392fa0e921c874934dbbf4194312ad20f04a0ed67a3cb3 |
+| jobserver | 0.1.36 | registry+https://github.com/rust-lang/crates.io-index | a1cd2b3c7d559deea925c21c9ec750b70fccb124d77d9d66bdaad54796a61be2 |
 | js-sys | 0.3.107 | registry+https://github.com/rust-lang/crates.io-index | 8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a |
 | khronos-egl | 6.0.0 | registry+https://github.com/rust-lang/crates.io-index | 6aae1df220ece3c0ada96b8153459b67eebe9ae9212258bb0134ae60416fdf76 |
 | khronos_api | 3.1.0 | registry+https://github.com/rust-lang/crates.io-index | e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc |
-| kurbo | 0.13.1 | registry+https://github.com/rust-lang/crates.io-index | 4b60dfc32f652b926df6192e55525b16d186c69d47876c3ead4da5cc9f8450e2 |
+| kurbo | 0.13.2 | registry+https://github.com/rust-lang/crates.io-index | d81955189231c3ba88324091588384f55ff31b2b651958892675a852cc0237ed |
 | lazy_static | 1.5.1 | registry+https://github.com/rust-lang/crates.io-index | 20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb |
 | lebe | 0.5.3 | registry+https://github.com/rust-lang/crates.io-index | 7a79a3332a6609480d7d0c9eab957bca6b455b91bb84e66d19f5ff66294b85b8 |
-| libc | 0.2.191 | registry+https://github.com/rust-lang/crates.io-index | 65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a |
+| libc | 0.2.192 | registry+https://github.com/rust-lang/crates.io-index | 8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308 |
 | libfuzzer-sys | 0.4.13 | registry+https://github.com/rust-lang/crates.io-index | a9fd2f41a1cba099f79a0b6b6c35656cf7c03351a7bae8ff0f28f25270f929d2 |
 | libloading | 0.8.9 | registry+https://github.com/rust-lang/crates.io-index | d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55 |
 | libm | 0.2.16 | registry+https://github.com/rust-lang/crates.io-index | b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981 |
 | libredox | 0.1.25 | registry+https://github.com/rust-lang/crates.io-index | 61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d |
 | libyaml-rs | 0.3.0 | registry+https://github.com/rust-lang/crates.io-index | 2e126dda6f34391ab7b444f9922055facc83c07a910da3eb16f1e4d9c45dc777 |
 | linebender_resource_handle | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | d4a5ff6bcca6c4867b1c4fd4ef63e4db7436ef363e0ad7531d1558856bae64f4 |
-| link-section | 0.19.4 | registry+https://github.com/rust-lang/crates.io-index | 4d9aae57673c1a235149777a74d152f3210ebd3e3b13346d2cdb6809e566bd3c |
+| link-section | 0.19.5 | registry+https://github.com/rust-lang/crates.io-index | 91d3c7928816ab9ebef4682f0ade7e64c74f0ecd50428cef4eeaa5aa62155307 |
 | linktime-proc-macro | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index | 7e57c38c1e860fd37c604281cdfb1dd2216977fd76a50f85ba2f388ef3219616 |
 | linux-raw-sys | 0.12.1 | registry+https://github.com/rust-lang/crates.io-index | 32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53 |
 | litemap | 0.8.3 | registry+https://github.com/rust-lang/crates.io-index | 47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae |
@@ -260,30 +267,31 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | loop9 | 0.1.5 | registry+https://github.com/rust-lang/crates.io-index | 0fae87c125b03c1d2c0150c90365d7d6bcc53fb73a9acaef207d2d065860f062 |
 | lyon_geom | 1.0.20 | registry+https://github.com/rust-lang/crates.io-index | d82dd26aa4dc0b5b70b9115de59824842bcb43cf4a28e1b1e6d0ad148c93f93e |
 | lyon_path | 1.0.19 | registry+https://github.com/rust-lang/crates.io-index | 5c463f9c428b7fc5ec885dcd39ce4aa61e29111d0e33483f6f98c74e89d8621e |
-| mac-notification-sys | 0.6.15 | registry+https://github.com/rust-lang/crates.io-index | fd604973958ddcc11b561193c0fb96ba146506ef2f231ef2e7c35fd2cbc9beca |
+| mac-notification-sys | 0.6.16 | registry+https://github.com/rust-lang/crates.io-index | 3742d444d053d3eef0787b08bebde4839dd4540195c8313d119dc4eccbc444a5 |
 | mach2 | 0.6.0 | registry+https://github.com/rust-lang/crates.io-index | dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b |
 | macro_rules_attribute | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index | b3ae8f6d608c795738406608304d30a2dfbdc8e58e44f7ba43236da5208ded3c |
 | macro_rules_attribute-proc_macro | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index | fc04a4c58212d57930a24bf47d3fa87485264a3a054e9c10e042eb373573ad3c |
 | maybe-rayon | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | 8ea1f30cedd69f0a2954655f7188c6a834246d2bcf1e315e2ac40c4b24dc9519 |
-| md-5 | 0.10.6 | registry+https://github.com/rust-lang/crates.io-index | d89e7ee0cfbedfc4da3340218492196241d89eefb6dab27de5df917a6d2e78cf |
-| memchr | 2.8.3 | registry+https://github.com/rust-lang/crates.io-index | cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98 |
+| md-5 | 0.11.0 | registry+https://github.com/rust-lang/crates.io-index | 69b6441f590336821bb897fb28fc622898ccceb1d6cea3fde5ea86b090c4de98 |
+| memchr | 2.8.4 | registry+https://github.com/rust-lang/crates.io-index | 4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36 |
 | memmap2 | 0.9.12 | registry+https://github.com/rust-lang/crates.io-index | 6b0ca1155a9ecc25aa12e8313a119f32edf0255fea2f44839c4ac0a12b2ac157 |
 | memoffset | 0.9.1 | registry+https://github.com/rust-lang/crates.io-index | 488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a |
 | miniz_oxide | 0.8.9 | registry+https://github.com/rust-lang/crates.io-index | 1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316 |
 | miniz_oxide | 0.9.1 | registry+https://github.com/rust-lang/crates.io-index | b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c |
-| moxcms | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b |
+| mio | 1.2.6 | registry+https://github.com/rust-lang/crates.io-index | 2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b |
+| moxcms | 0.8.2 | registry+https://github.com/rust-lang/crates.io-index | c43bc72de2af4ccf9054523f29f90a5d5358c7fa55b10cbed92de2208ba71191 |
 | multiversion | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | eb8a68be21d0755f83bfe47e79b896cc732687cf1903f0e50585e8d6ecc53076 |
 | multiversion-macros | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | a05e0c3c3e4edaa21d87c645852ed0b0c3663752bcc6ec43353bd6189dce35e1 |
 | multiversion_no_op | 1.0.0 | registry+https://github.com/rust-lang/crates.io-index | 743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d |
-| naga | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| naga-types | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
+| naga | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 17ba9a16a6cd50901d4f029de1ad351bd014bcc23d883c66f1911b0f27b7f508 |
+| naga-types | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 2428c828d90a9e4a88a0ad1a1e963136a5ae7e852c3bd9c120d6e0cdafa80cc3 |
 | ndk-sys | 0.6.0+11769913 | registry+https://github.com/rust-lang/crates.io-index | ee6cda3051665f1fb8d9e08fc35c96d5a244fb1be711a03b71118828afc9a873 |
 | new_debug_unreachable | 1.0.6 | registry+https://github.com/rust-lang/crates.io-index | 650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086 |
 | nix | 0.28.0 | registry+https://github.com/rust-lang/crates.io-index | ab2156c4fce2f8df6c499cc1c763e4394b7482525bf2a9701c9d79d215f519e4 |
 | no_std_io2 | 0.9.4 | registry+https://github.com/rust-lang/crates.io-index | 418abd1b6d34fbf6cae440dc874771b0525a604428704c76e48b29a5e67b8003 |
 | nom | 8.0.0 | registry+https://github.com/rust-lang/crates.io-index | df9761775871bdef83bee530e60050f7e54b1105350d6884eb0fb4f46c2f9405 |
 | noop_proc_macro | 0.3.0 | registry+https://github.com/rust-lang/crates.io-index | 0676bb32a98c1a483ce53e500a81ad9c3d5b3f7c920c28c24e9cb0980d0b5bc8 |
-| notify-rust | 4.19.0 | registry+https://github.com/rust-lang/crates.io-index | 57da5b5d3b7809bf71858da5a2818c3404ca4688c02c8abecdda0fcdec235df3 |
+| notify-rust | 4.19.1 | registry+https://github.com/rust-lang/crates.io-index | 218ebf2ec539038fbd9ffbc292e78a186586efcf1e39e51a2df102d0b9b4ef46 |
 | ntapi | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | c3b335231dfd352ffb0f8017f3b6027a4917f7df785ea2143d8af2adc66980ae |
 | num | 0.4.3 | registry+https://github.com/rust-lang/crates.io-index | 35bd024e8b2ff75562e5f34e7f4905839deb4b22955ef5e73d2fea1b9813cb23 |
 | num-bigint | 0.4.8 | registry+https://github.com/rust-lang/crates.io-index | c89e69e7e0f03bea5ef08013795c25018e101932225a656383bd384495ecc367 |
@@ -321,11 +329,11 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | objc2-user-notifications | 0.3.2 | registry+https://github.com/rust-lang/crates.io-index | 9df9128cbbfef73cda168416ccf7f837b62737d748333bfe9ab71c245d76613e |
 | object | 0.40.0 | registry+https://github.com/rust-lang/crates.io-index | dd229a0361b9d0d4396176e02d65897f487eebeab7caa6d443855ee152ca0b9c |
 | once_cell | 1.21.4 | registry+https://github.com/rust-lang/crates.io-index | 9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50 |
-| oo7 | 0.6.0 | git+https://github.com/zed-industries/oo7?rev=731c1215edb6905876c6137ab300428c7b8d7c13#731c1215edb6905876c6137ab300428c7b8d7c13 |  |
+| oo7 | 0.7.3 | registry+https://github.com/rust-lang/crates.io-index | 3ec8290d90d67eebc9b4cbd26536f222c52a4ef99c449ee4d462057e70af2fc8 |
 | open | 5.4.5 | registry+https://github.com/rust-lang/crates.io-index | 8d8c8b8e725ad26404d6896eb2f064294a0a7b4f1d9120210d85544684c4ca95 |
 | option-ext | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index | 04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d |
 | ordered-float | 5.5.1 | registry+https://github.com/rust-lang/crates.io-index | 7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab |
-| ordered-stream | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index | 9aa2b01e1d916879f73a53d01d1d6cee68adbb31d6d9177a8cfce093cced1d50 |
+| ordered-stream | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index | 7e27344bab6bd370563c941d3bc338c1af8c6b93245abbe4a9a75f7c03a8c41f |
 | parking | 2.2.1 | registry+https://github.com/rust-lang/crates.io-index | f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba |
 | parking_lot | 0.12.5 | registry+https://github.com/rust-lang/crates.io-index | 93857453250e3077bd71ff98b6a65ea6621a19bb0f559a85248955ac12c45a1a |
 | parking_lot_core | 0.9.12 | registry+https://github.com/rust-lang/crates.io-index | 2621685985a2ebf1c516881c026032ac7deafcda1a2c9b7850dc81e3dfcb64c1 |
@@ -334,7 +342,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | pastey | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index | 2ee67f1008b1ba2321834326597b8e186293b049a023cdef258527550b9935b4 |
 | pathfinder_geometry | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index | 0b7b7e7b4ea703700ce73ebf128e1450eb69c3a8329199ffbfb9b2a0418e5ad3 |
 | pathfinder_simd | 0.5.7 | registry+https://github.com/rust-lang/crates.io-index | 866282e66a5609f51217181eecb81cf4f2bf78c79d41b662f9cf711e0fcb60ff |
-| pbkdf2 | 0.12.2 | registry+https://github.com/rust-lang/crates.io-index | f8ed6a7761f76e3b9f92dfb0a60a6a6477c61024b775147ff0973a02653abaf2 |
+| pbkdf2 | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | 112d82ceb8c5bf524d9af484d4e4970c9fd5a0cc15ba14ad93dccd28873b0629 |
 | percent-encoding | 2.3.2 | registry+https://github.com/rust-lang/crates.io-index | 9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220 |
 | phf | 0.13.1 | registry+https://github.com/rust-lang/crates.io-index | c1562dc717473dbaa4c1f85a36410e03c047b2e7df7f45ee938fbef64ae7fadf |
 | phf_generator | 0.13.1 | registry+https://github.com/rust-lang/crates.io-index | 135ace3a761e564ec88c03a77317a7c6b80bb7f7135ef2544dbe054243b89737 |
@@ -343,11 +351,11 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | pico-args | 0.5.0 | registry+https://github.com/rust-lang/crates.io-index | 5be167a7af36ee22fe3115051bc51f6e6c7054c9348e28deb4f49bd6f705a315 |
 | pin-project | 1.2.0 | registry+https://github.com/rust-lang/crates.io-index | a6c2123f4708bbd422630a6dae7c03f678b1ce1f1c99e4c4b3beac69c8174cc9 |
 | pin-project-internal | 1.2.0 | registry+https://github.com/rust-lang/crates.io-index | 358938fd6df944c1e44bb328b60fb275f13c804aac47ba26a1165d45a3f87756 |
-| pin-project-lite | 0.2.18 | registry+https://github.com/rust-lang/crates.io-index | c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752 |
+| pin-project-lite | 0.2.19 | registry+https://github.com/rust-lang/crates.io-index | f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe |
 | piper | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index | c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1 |
 | pkg-config | 0.3.34 | registry+https://github.com/rust-lang/crates.io-index | f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548 |
 | png | 0.18.1 | registry+https://github.com/rust-lang/crates.io-index | 60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61 |
-| polling | 3.11.0 | registry+https://github.com/rust-lang/crates.io-index | 5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218 |
+| polling | 3.12.0 | registry+https://github.com/rust-lang/crates.io-index | 7ef68681b8567f8908e84dbaf3e0ca8d6200671d9c4b6b791b6ced20341465bb |
 | pollster | 0.4.0 | registry+https://github.com/rust-lang/crates.io-index | 2f3a9f18d041e6d0e102a0a46750538147e5e8992d3b4873aaafee2520b00ce3 |
 | polycool | 0.4.0 | registry+https://github.com/rust-lang/crates.io-index | 50596ddc09eb5ad5f75cacd40209568e66df71baf86e1499a0e99c4cff12a5a6 |
 | portable-atomic | 1.15.0 | registry+https://github.com/rust-lang/crates.io-index | 05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85 |
@@ -361,13 +369,13 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | proc-macro2 | 1.0.107 | registry+https://github.com/rust-lang/crates.io-index | 985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9 |
 | profiling | 1.0.18 | registry+https://github.com/rust-lang/crates.io-index | 3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5 |
 | profiling-procmacros | 1.0.18 | registry+https://github.com/rust-lang/crates.io-index | 4488a4a36b9a4ba6b9334a32a39971f77c1436ec82c38707bce707699cc3bbcb |
-| pxfm | 0.1.30 | registry+https://github.com/rust-lang/crates.io-index | d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea |
+| pxfm | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index | 9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f |
 | qoi | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | 7f6d64c71eb498fe9eae14ce4ec935c555749aef511cca85b5568910d6e48001 |
 | quick-error | 2.0.1 | registry+https://github.com/rust-lang/crates.io-index | a993555f31e5a609f617c12db6250dedcac1b0a85076912c436e6fc9b2c8e6a3 |
 | quick-xml | 0.41.0 | registry+https://github.com/rust-lang/crates.io-index | e660451e55124f798a69a5af3f49ccfbefbd41910eefd25caf2393e1f3473ec1 |
 | quote | 1.0.47 | registry+https://github.com/rust-lang/crates.io-index | 1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001 |
 | r-efi | 5.3.0 | registry+https://github.com/rust-lang/crates.io-index | 69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f |
-| r-efi | 6.0.0 | registry+https://github.com/rust-lang/crates.io-index | f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf |
+| r-efi | 7.2.0 | registry+https://github.com/rust-lang/crates.io-index | 985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4 |
 | rand | 0.8.8 | registry+https://github.com/rust-lang/crates.io-index | e058c7de0b26af77780c769414d6257830bb240f3c38477dbc2c16e5f54d6d4c |
 | rand | 0.9.5 | registry+https://github.com/rust-lang/crates.io-index | b9ef1d0d795eb7d84685bca4f72f3649f064e6641543d3a8c415898726a57b41 |
 | rand_chacha | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index | e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88 |
@@ -375,7 +383,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | rand_core | 0.6.4 | registry+https://github.com/rust-lang/crates.io-index | ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c |
 | rand_core | 0.9.5 | registry+https://github.com/rust-lang/crates.io-index | 76afc826de14238e6e8c374ddcc1fa19e374fd8dd986b0d2af0d02377261d83c |
 | range-alloc | 0.1.5 | registry+https://github.com/rust-lang/crates.io-index | ca45419789ae5a7899559e9512e58ca889e41f04f1f2445e9f4b290ceccd1d08 |
-| rangemap | 1.9.0 | registry+https://github.com/rust-lang/crates.io-index | f2d43a8c8c74056248124068fde0df374d1ddf9039e747d190f01c36faeaab08 |
+| rangemap | 1.10.0 | registry+https://github.com/rust-lang/crates.io-index | 29c02dfcabcb2d496f41c9cdf9d5a33e115455225c68012e1a98f589e04dbffd |
 | rav1e | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | 43b6dd56e85d9483277cde964fd1bdb0428de4fec5ebba7540995639a21cb32b |
 | ravif | 0.13.0 | registry+https://github.com/rust-lang/crates.io-index | e52310197d971b0f5be7fe6b57530dcd27beb35c1b013f29d66c1ad73fbbcc45 |
 | raw-window-handle | 0.6.2 | registry+https://github.com/rust-lang/crates.io-index | 20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539 |
@@ -384,28 +392,28 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | rayon-core | 1.13.0 | registry+https://github.com/rust-lang/crates.io-index | 22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91 |
 | read-fonts | 0.37.0 | registry+https://github.com/rust-lang/crates.io-index | 7b634fabf032fab15307ffd272149b622260f55974d9fad689292a5d33df02e5 |
 | read-fonts | 0.41.0 | registry+https://github.com/rust-lang/crates.io-index | 046a7d674daf459825b32f5062056d6882db0d2f5a479fbd76ccfc870ac18709 |
+| read-fonts | 0.47.0 | registry+https://github.com/rust-lang/crates.io-index | a39d2f8f681030a7bcbbcf3e8568775ac2393afd51401a2e2133ee89e3953897 |
 | redox_syscall | 0.5.18 | registry+https://github.com/rust-lang/crates.io-index | ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d |
 | redox_users | 0.5.3 | registry+https://github.com/rust-lang/crates.io-index | 60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0 |
 | ref-cast | 1.0.27 | registry+https://github.com/rust-lang/crates.io-index | 7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3 |
 | ref-cast-impl | 1.0.27 | registry+https://github.com/rust-lang/crates.io-index | 92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a |
-| refineable | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
+| refineable | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
 | regex | 1.13.2 | registry+https://github.com/rust-lang/crates.io-index | 9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857 |
 | regex-automata | 0.4.19 | registry+https://github.com/rust-lang/crates.io-index | 41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158 |
 | regex-syntax | 0.8.12 | registry+https://github.com/rust-lang/crates.io-index | d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6 |
 | renderdoc-sys | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 19b30a45b0cd0bcca8037f3d0dc3421eaf95327a17cad11964fb8179b4fc4832 |
 | resvg | 0.49.0 | registry+https://github.com/rust-lang/crates.io-index | 1572844b6727a1bf842190e9947641a68ac44bed83f50afb4bd1407a2564bee8 |
 | rgb | 0.8.53 | registry+https://github.com/rust-lang/crates.io-index | 47b34b781b31e5d73e9fbc8689c70551fd1ade9a19e3e28cfec8580a79290cc4 |
-| roxmltree | 0.20.0 | registry+https://github.com/rust-lang/crates.io-index | 6c20b6793b5c2fa6553b250154b78d6d0db37e72700ae35fad9387a46f487c97 |
-| roxmltree | 0.21.2 | registry+https://github.com/rust-lang/crates.io-index | 9da7f59328b09405b181fee1018925fad50f157afb43c0c0f5c522c256dd5907 |
+| roxmltree | 0.21.3 | registry+https://github.com/rust-lang/crates.io-index | 4a9cd7b33b8883867a277a43930e18c9ba8a6e0c4950fddc95e4bab50609787a |
 | rustc-demangle | 0.1.28 | registry+https://github.com/rust-lang/crates.io-index | b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb |
 | rustc-hash | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2 |
-| rustc-hash | 2.1.3 | registry+https://github.com/rust-lang/crates.io-index | 6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d |
+| rustc-hash | 2.1.5 | registry+https://github.com/rust-lang/crates.io-index | 2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf |
 | rustc_version | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92 |
-| rustix | 1.1.6 | registry+https://github.com/rust-lang/crates.io-index | e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa |
+| rustix | 1.1.7 | registry+https://github.com/rust-lang/crates.io-index | 78fc28619c8989d5a51b5e9d2aa50debdfbb0ede0659b117f31a1bf800072f51 |
 | rustversion | 1.0.23 | registry+https://github.com/rust-lang/crates.io-index | cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f |
 | ryu | 1.0.23 | registry+https://github.com/rust-lang/crates.io-index | 9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f |
 | same-file | 1.0.6 | registry+https://github.com/rust-lang/crates.io-index | 93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502 |
-| scheduler | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
+| scheduler | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
 | schemars | 1.2.3 | registry+https://github.com/rust-lang/crates.io-index | ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e |
 | schemars_derive | 1.2.3 | registry+https://github.com/rust-lang/crates.io-index | e1c3a92094fa7d61aa124645844facb6b554dfc797136d0f5fd1f890e2bffc69 |
 | scoped-tls | 1.0.1 | registry+https://github.com/rust-lang/crates.io-index | e1cf6437eb19a8f4a6cc0f7dca544973b0b78843adbfeb3683d1a94a0024a294 |
@@ -413,36 +421,37 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | seahash | 4.1.0 | registry+https://github.com/rust-lang/crates.io-index | 1c107b6f4780854c8b126e228ea8869f4d7b71260f962fefb57b996b8959ba6b |
 | self_cell | 1.3.0 | registry+https://github.com/rust-lang/crates.io-index | 2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813 |
 | semver | 1.0.28 | registry+https://github.com/rust-lang/crates.io-index | 8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd |
-| serde | 1.0.229 | registry+https://github.com/rust-lang/crates.io-index | 4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba |
+| serde | 1.0.230 | registry+https://github.com/rust-lang/crates.io-index | 8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9 |
 | serde_bytes | 0.11.19 | registry+https://github.com/rust-lang/crates.io-index | a5d440709e79d88e51ac01c4b72fc6cb7314017bb7da9eeff678aa94c10e3ea8 |
-| serde_core | 1.0.229 | registry+https://github.com/rust-lang/crates.io-index | 67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48 |
-| serde_derive | 1.0.229 | registry+https://github.com/rust-lang/crates.io-index | e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348 |
+| serde_core | 1.0.230 | registry+https://github.com/rust-lang/crates.io-index | 10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28 |
+| serde_derive | 1.0.230 | registry+https://github.com/rust-lang/crates.io-index | b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e |
 | serde_derive_internals | 0.30.0 | registry+https://github.com/rust-lang/crates.io-index | f852137cce035d6a4df67ccce505ff6b3e9fd3a10e3e52b24dc71e650bb1a9bd |
-| serde_json | 1.0.154 | registry+https://github.com/rust-lang/crates.io-index | e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6 |
+| serde_json | 1.0.157 | registry+https://github.com/rust-lang/crates.io-index | debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc |
 | serde_repr | 0.1.21 | registry+https://github.com/rust-lang/crates.io-index | 8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906 |
 | serde_spanned | 0.6.9 | registry+https://github.com/rust-lang/crates.io-index | bf41e0cfaf7226dca15e8197172c295a782857fcb97fad1808a166870dee75a3 |
 | serde_spanned | 1.1.3 | registry+https://github.com/rust-lang/crates.io-index | 9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782 |
 | serde_urlencoded | 0.7.1 | registry+https://github.com/rust-lang/crates.io-index | d3491c14715ca2294c4d6a88f15e84739788c1d030eed8c110436aafdaa2f3fd |
-| serial2 | 0.2.39 | registry+https://github.com/rust-lang/crates.io-index | c924c7ef58d1fb741cfecb65b9b38a9e049841edd1e419544089f0cbb5a127e7 |
+| serial2 | 0.2.41 | registry+https://github.com/rust-lang/crates.io-index | 900b0c1a23bdcf0d1e202621b1306c6e1dffa723b372b161376ffaeeb49d2db5 |
 | sha1_smol | 1.0.1 | registry+https://github.com/rust-lang/crates.io-index | bbfa15b3dddfee50a0fff136974b3e1bde555604ba463834a7eb7deb6417705d |
-| sha2 | 0.10.9 | registry+https://github.com/rust-lang/crates.io-index | a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283 |
+| sha2 | 0.11.3 | registry+https://github.com/rust-lang/crates.io-index | 820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c |
 | shared_library | 0.1.9 | registry+https://github.com/rust-lang/crates.io-index | 5a9e7e0f2bfae24d8a5b5a66c5b257a83c7412304311512a0c054cd5e619da11 |
 | shell-words | 1.1.1 | registry+https://github.com/rust-lang/crates.io-index | dc6fe69c597f9c37bfeeeeeb33da3530379845f10be461a66d16d03eca2ded77 |
 | shlex | 2.0.1 | registry+https://github.com/rust-lang/crates.io-index | f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba |
-| signal-hook-registry | 1.4.8 | registry+https://github.com/rust-lang/crates.io-index | c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b |
+| signal-hook-registry | 1.4.9 | registry+https://github.com/rust-lang/crates.io-index | e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34 |
 | simd-adler32 | 0.3.10 | registry+https://github.com/rust-lang/crates.io-index | 3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea |
 | simd_helpers | 0.1.1 | registry+https://github.com/rust-lang/crates.io-index | f48ea32978b7ad365bd1ecce83827746d5d50dc006a8c85112b7acc3c716e3e7 |
 | simdutf8 | 0.1.5 | registry+https://github.com/rust-lang/crates.io-index | e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e |
 | simplecss | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index | 7a9c6883ca9c3c7c90e888de77b7a5c849c779d25d74a1269b0218b14e8b136c |
-| siphasher | 1.0.4 | registry+https://github.com/rust-lang/crates.io-index | 33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256 |
+| siphasher | 1.0.5 | registry+https://github.com/rust-lang/crates.io-index | 54b968a05db2b6e4775083dace666558c5ebb5fce602385006c48dfe8d68454e |
 | skrifa | 0.40.0 | registry+https://github.com/rust-lang/crates.io-index | 7fbdfe3d2475fbd7ddd1f3e5cf8288a30eb3e5f95832829570cd88115a7434ac |
 | skrifa | 0.44.0 | registry+https://github.com/rust-lang/crates.io-index | 819ab7d62b1d3e72d9d9dea5650bac30424f9111364bb94928dbf5ecad1baa68 |
+| skrifa | 0.50.0 | registry+https://github.com/rust-lang/crates.io-index | e85ba678a6023a063d0a78c8770f1c166674ef46af13523d05eff67430f79dfe |
 | slab | 0.4.12 | registry+https://github.com/rust-lang/crates.io-index | 0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5 |
 | slotmap | 1.1.1 | registry+https://github.com/rust-lang/crates.io-index | bdd58c3c93c3d278ca835519292445cb4b0d4dc59ccfdf7ceadaab3f8aeb4038 |
-| smallvec | 1.16.6 | registry+https://github.com/rust-lang/crates.io-index | 3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59 |
+| smallvec | 1.16.7 | registry+https://github.com/rust-lang/crates.io-index | a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b |
 | smol | 2.0.2 | registry+https://github.com/rust-lang/crates.io-index | a33bd3e260892199c3ccfc487c88b2da2265080acb316cd920da72fdfd7c599f |
 | smol_str | 0.3.7 | registry+https://github.com/rust-lang/crates.io-index | eeb7109d23f319619d4cc0de5464613c8b7b1a09db2774a58101459cf6be2f10 |
-| socket2 | 0.6.5 | registry+https://github.com/rust-lang/crates.io-index | c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4 |
+| socket2 | 0.6.7 | registry+https://github.com/rust-lang/crates.io-index | 6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b |
 | spin | 0.10.1 | registry+https://github.com/rust-lang/crates.io-index | 023a211cb3138dbc438680b32560ad89f699977624c9f8dbb95a47d5b4c07dd3 |
 | spin | 0.9.9 | registry+https://github.com/rust-lang/crates.io-index | 3763264f6b73151db08c50ff20d7d8a0b8796e021cdea7ceedad07b80155fa0e |
 | spirv | 0.4.0+sdk-1.4.341.0 | registry+https://github.com/rust-lang/crates.io-index | d9571ea910ebd84c86af4b3ed27f9dbdc6ad06f17c5f96146b2b671e2976744f |
@@ -452,16 +461,16 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | strum | 0.28.0 | registry+https://github.com/rust-lang/crates.io-index | 9628de9b8791db39ceda2b119bbe13134770b56c138ec1d3af810d045c04f9bd |
 | strum_macros | 0.28.0 | registry+https://github.com/rust-lang/crates.io-index | ab85eea0270ee17587ed4156089e10b9e6880ee688791d45a905f5b1ca36f664 |
 | subtle | 2.6.1 | registry+https://github.com/rust-lang/crates.io-index | 13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292 |
-| sum_tree | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
+| sum_tree | 0.1.0 | git+https://github.com/zed-industries/gpui?rev=72729192efec27c9f1072f5fba3c272dc38ee2fa#72729192efec27c9f1072f5fba3c272dc38ee2fa |  |
 | svg_fmt | 0.4.5 | registry+https://github.com/rust-lang/crates.io-index | 0193cc4331cfd2f3d2011ef287590868599a2f33c3e69bc22c1a3d3acf9e02fb |
 | svgtypes | 0.16.2 | registry+https://github.com/rust-lang/crates.io-index | 9f12b12995e3638c70618c1facb1ce65302f6a6f706b675f07c58a5d7391120e |
-| swash | 0.2.10 | registry+https://github.com/rust-lang/crates.io-index | 6c2499c2d826531388872b2268718aed907a39bd785ab0dcfe57fab26283f92e |
+| swash | 0.2.11 | registry+https://github.com/rust-lang/crates.io-index | e6f621388fa1ef631c2d6e6349da3c850ef3a06df6b8c883b4ae7073046cde8e |
 | syn | 2.0.119 | registry+https://github.com/rust-lang/crates.io-index | 872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297 |
 | syn | 3.0.10 | registry+https://github.com/rust-lang/crates.io-index | 4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79 |
 | synstructure | 0.14.0 | registry+https://github.com/rust-lang/crates.io-index | 901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02 |
 | sys-locale | 0.3.2 | registry+https://github.com/rust-lang/crates.io-index | 8eab9a99a024a169fe8a903cf9d4a3b3601109bcc13bd9e3c6fff259138626c4 |
 | sysinfo | 0.31.4 | registry+https://github.com/rust-lang/crates.io-index | 355dbe4f8799b304b05e1b0f05fc59b2a18d36645cf169607da45bde2f69a1be |
-| taffy | 0.15.0 | registry+https://github.com/rust-lang/crates.io-index | 3c8480887e8803986d96a7173729565520d4bbb721ad6b7ad6941a22897207aa |
+| taffy | 0.16.1 | registry+https://github.com/rust-lang/crates.io-index | 0540afe6467b1fe9ac55f748212d517f3ae349e77c00aaafb3e57095576c2c8b |
 | target-features | 0.1.6 | registry+https://github.com/rust-lang/crates.io-index | c1bbb9f3c5c463a01705937a24fdabc5047929ac764b2d5b9cf681c1f5041ed5 |
 | tauri-winrt-notification | 0.8.1 | registry+https://github.com/rust-lang/crates.io-index | f37a6c354fd28fc9e322ed9bd47e3959576dad28c9d58ea1cf888cce1c7ccb36 |
 | tempfile | 3.27.0 | registry+https://github.com/rust-lang/crates.io-index | 32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd |
@@ -478,19 +487,19 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | tiny-skia-path | 0.12.0 | registry+https://github.com/rust-lang/crates.io-index | edca365c3faccca67d06593c5980fa6c57687de727a03131735bb85f01fdeeb9 |
 | tinystr | 0.8.5 | registry+https://github.com/rust-lang/crates.io-index | abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a |
 | tinyvec | 1.13.3 | registry+https://github.com/rust-lang/crates.io-index | fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee |
-| tokio | 1.54.1 | registry+https://github.com/rust-lang/crates.io-index | b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3 |
+| tokio | 1.55.0 | registry+https://github.com/rust-lang/crates.io-index | ecb21a858e7bdbe77dd1bc4a733743458aa1264d26f127ee7de297c57de2af1e |
 | toml | 0.8.23 | registry+https://github.com/rust-lang/crates.io-index | dc1beb996b9d83529a9e75c17a1686767d148d70663143c7854d8b4a09ced362 |
 | toml | 1.2.3+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073 |
 | toml_datetime | 0.6.11 | registry+https://github.com/rust-lang/crates.io-index | 22cddaf88f4fbc13c51aebbf5f8eceb5c7c5a9da2ac40a13519eb5b0a0e8f11c |
 | toml_datetime | 1.1.3+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49 |
 | toml_edit | 0.22.27 | registry+https://github.com/rust-lang/crates.io-index | 41fe8c660ae4257887cf66394862d21dbca4a6ddd26f04a3560410406a2f819a |
-| toml_edit | 0.25.21+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4 |
+| toml_edit | 0.25.22+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 6b9e2f174230a9e221833335599d494f42b5888d57ba05bad4ea1eea52708a79 |
 | toml_parser | 1.1.7+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a |
 | toml_write | 0.1.2 | registry+https://github.com/rust-lang/crates.io-index | 5d99f8c9a7727884afe522e9bd5edbfc91a3312b36a77b5fb8926e4c31a41801 |
 | toml_writer | 1.2.0+spec-1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a |
-| tracing | 0.1.44 | registry+https://github.com/rust-lang/crates.io-index | 63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100 |
-| tracing-attributes | 0.1.31 | registry+https://github.com/rust-lang/crates.io-index | 7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da |
-| tracing-core | 0.1.36 | registry+https://github.com/rust-lang/crates.io-index | db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a |
+| tracing | 0.1.45 | registry+https://github.com/rust-lang/crates.io-index | 9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77 |
+| tracing-attributes | 0.1.32 | registry+https://github.com/rust-lang/crates.io-index | a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64 |
+| tracing-core | 0.1.37 | registry+https://github.com/rust-lang/crates.io-index | 35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f |
 | ttf-parser | 0.25.1 | registry+https://github.com/rust-lang/crates.io-index | d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31 |
 | typenum | 1.20.1 | registry+https://github.com/rust-lang/crates.io-index | b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20 |
 | uds_windows | 1.2.1 | registry+https://github.com/rust-lang/crates.io-index | f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e |
@@ -499,7 +508,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | unicode-linebreak | 0.1.5 | registry+https://github.com/rust-lang/crates.io-index | 3b09c83c3c29d37506a3e260c08c03743a6bb66a9cd432c6934ab501a190571f |
 | unicode-properties | 0.1.3 | registry+https://github.com/rust-lang/crates.io-index | e70f2a8b45122e719eb623c01822704c4e0907e7e426a05927e1a1cfff5b75d0 |
 | unicode-script | 0.5.9 | registry+https://github.com/rust-lang/crates.io-index | aa04c955db05429d464c74d495c1ee677e1866e783a4c3747f9c0cef7756cabf |
-| unicode-segmentation | 1.13.3 | registry+https://github.com/rust-lang/crates.io-index | c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8 |
+| unicode-segmentation | 1.14.0 | registry+https://github.com/rust-lang/crates.io-index | 8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc |
 | unicode-vo | 0.1.0 | registry+https://github.com/rust-lang/crates.io-index | b1d386ff53b415b7fe27b50bb44679e2cc4660272694b7b6f3326d8480823a94 |
 | unicode-width | 0.2.3 | registry+https://github.com/rust-lang/crates.io-index | ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557 |
 | url | 2.5.9 | registry+https://github.com/rust-lang/crates.io-index | f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a |
@@ -520,7 +529,6 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | wasm-bindgen-macro | 0.2.130 | registry+https://github.com/rust-lang/crates.io-index | 6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9 |
 | wasm-bindgen-macro-support | 0.2.130 | registry+https://github.com/rust-lang/crates.io-index | 2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a |
 | wasm-bindgen-shared | 0.2.130 | registry+https://github.com/rust-lang/crates.io-index | 3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e |
-| wasm_thread | 0.3.3 | git+https://github.com/zed-industries/wasm_thread?rev=0cf96c7708dfb97ccf3da50347e25edcf75d6937#0cf96c7708dfb97ccf3da50347e25edcf75d6937 |  |
 | wayland-backend | 0.3.17 | registry+https://github.com/rust-lang/crates.io-index | 38a91b4eaddff87b1cd1074985e3713da4af2c49742d1b356b2c01670a67a078 |
 | wayland-client | 0.31.15 | registry+https://github.com/rust-lang/crates.io-index | e3c36a0f861ad76d0901f2800b46321410d9f73f2ea88aac0650d86c32688073 |
 | wayland-cursor | 0.31.14 | registry+https://github.com/rust-lang/crates.io-index | 4a52d18780be9b1314328a3de5f930b73d2200112e3849ca6cb11822793fb34d |
@@ -532,18 +540,18 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | web-sys | 0.3.107 | registry+https://github.com/rust-lang/crates.io-index | d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88 |
 | web-time | 1.1.0 | registry+https://github.com/rust-lang/crates.io-index | 5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb |
 | weezl | 0.1.12 | registry+https://github.com/rust-lang/crates.io-index | a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88 |
-| wgpu | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core-deps-apple | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core-deps-emscripten | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core-deps-linux-android-bsd | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core-deps-wasm | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-core-deps-windows | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-hal | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-naga-bridge | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-sync | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| wgpu-types | 30.0.0 | git+https://github.com/gfx-rs/wgpu?rev=cddb2f5d80dc0009b2ef6767635140cacf90a007#cddb2f5d80dc0009b2ef6767635140cacf90a007 |  |
-| which | 8.0.6 | registry+https://github.com/rust-lang/crates.io-index | bae2f2b2b816647a1cab1acc91f5bd20812d53cb344382635ec2181940c8034f |
+| wgpu | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 317ad7329421c30fe5a69a906f730dc07af8a20df6341d9289fcff9af7a9b4cf |
+| wgpu-core | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 6db6d9be1e22e62742c9471baaa551f6a24accc60ae49deb1c57e43555072827 |
+| wgpu-core-deps-apple | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | a7e39e024e1959e515a4f8d25a9b5210e0dc241d9fba1db8d1dd627dfa3f5b58 |
+| wgpu-core-deps-emscripten | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | dbc2a9ba7de68873a70ed524f73df471bd8feab47c60993cd265a397972f8dee |
+| wgpu-core-deps-linux-android-bsd | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 6678f1b473c26671bcf09fe0e751e56e99a474292e5db391d4fbd459840c520b |
+| wgpu-core-deps-wasm | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 87cd8f624ff9d4f905655470cce53738d745f59d68ed8da1909ffbe4e4ae39d7 |
+| wgpu-core-deps-windows | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | e74fbf1552b6da5fde02f849a941b88f3758e739f1a4d28eef9a5bce03b7a0c9 |
+| wgpu-hal | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 97ba5a341557bbb85a670e1f710ea500d069013d4add5b23eea7548a3755e2db |
+| wgpu-naga-bridge | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | c4f06350741a4f03d1e075819766f5424b5fd5dafa7b3d150db2d1bda3901229 |
+| wgpu-sync | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 3d69b34b28350a5c6690d7023ebf72be32c9d1abed381045a0b6bdc067f20ba8 |
+| wgpu-types | 31.0.1 | registry+https://github.com/rust-lang/crates.io-index | 0862eb6089dfbf04cf0a669346e700bd80299dba6c523c648b0d3fa57b155878 |
+| which | 8.0.7 | registry+https://github.com/rust-lang/crates.io-index | 02dcfab1bfc27ac683a5d3575510a6790986484b7ff56ccfc0aece0ec490f7db |
 | winapi | 0.3.9 | registry+https://github.com/rust-lang/crates.io-index | 5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419 |
 | winapi-i686-pc-windows-gnu | 0.4.0 | registry+https://github.com/rust-lang/crates.io-index | ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6 |
 | winapi-util | 0.1.11 | registry+https://github.com/rust-lang/crates.io-index | c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22 |
@@ -564,6 +572,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | windows-interface | 0.57.0 | registry+https://github.com/rust-lang/crates.io-index | 29bee4b38ea3cde66011baa44dba677c432a78593e202392d1e9070cf2a7fca7 |
 | windows-interface | 0.59.3 | registry+https://github.com/rust-lang/crates.io-index | 3f316c4a2570ba26bbec722032c4099d8c8bc095efccdc15688708623367e358 |
 | windows-link | 0.1.3 | registry+https://github.com/rust-lang/crates.io-index | 5e6ad25900d524eaabdbbb96d20b4311e1e7ae1699af4fb28c17ae66c80d798a |
+| windows-link | 0.101.0 | registry+https://github.com/rust-lang/crates.io-index | f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4 |
 | windows-link | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index | f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5 |
 | windows-numerics | 0.2.0 | registry+https://github.com/rust-lang/crates.io-index | 9150af68066c4c5c07ddc0ce30421554771e528bde427614c61038bc2c92c2b1 |
 | windows-numerics | 0.3.1 | registry+https://github.com/rust-lang/crates.io-index | 6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26 |
@@ -573,6 +582,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | windows-result | 0.4.1 | registry+https://github.com/rust-lang/crates.io-index | 7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5 |
 | windows-strings | 0.4.2 | registry+https://github.com/rust-lang/crates.io-index | 56e6c93f3a0c3b36176cb1327a4958a0353d5d166c2a35cb268ace15e91d3b57 |
 | windows-strings | 0.5.1 | registry+https://github.com/rust-lang/crates.io-index | 7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091 |
+| windows-sys | 0.101.0 | registry+https://github.com/rust-lang/crates.io-index | eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c |
 | windows-sys | 0.61.2 | registry+https://github.com/rust-lang/crates.io-index | ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc |
 | windows-targets | 0.52.6 | registry+https://github.com/rust-lang/crates.io-index | 9b724f72796e036ab90c1021d4780d4d3d648aca59e491e6b98e725b84e99973 |
 | windows-threading | 0.1.0 | registry+https://github.com/rust-lang/crates.io-index | b66463ad2e0ea3bbf808b7f1d371311c80e115c0b71d60efc142cafbcfb057a6 |
@@ -597,7 +607,7 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | x11rb | 0.13.2 | registry+https://github.com/rust-lang/crates.io-index | 9993aa5be5a26815fe2c3eacfc1fde061fc1a1f094bf1ad2a18bf9c495dd7414 |
 | x11rb-protocol | 0.13.2 | registry+https://github.com/rust-lang/crates.io-index | ea6fc2961e4ef194dcbfe56bb845534d0dc8098940c7e5c012a258bfec6701bd |
 | xcb | 1.7.1 | registry+https://github.com/rust-lang/crates.io-index | a6c2ad15e0e922856ee89afe862b8992334bbe7953adad56cd1199358cb30566 |
-| xcursor | 0.3.11 | registry+https://github.com/rust-lang/crates.io-index | 163b33ed8786455e2fa5d72f554057ce3f3182425434f756cd39c99839d88e23 |
+| xcursor | 0.3.12 | registry+https://github.com/rust-lang/crates.io-index | 083a6e8d274c0502e7dc9b37f9bc26fdaf666efc9002c38815ea50d19a179aac |
 | xim-ctext | 0.3.0 | git+https://github.com/zed-industries/xim-rs.git?rev=16f35a2c881b815a2b6cdfd6687988e84f8447d8#16f35a2c881b815a2b6cdfd6687988e84f8447d8 |  |
 | xim-parser | 0.2.1 | git+https://github.com/zed-industries/xim-rs.git?rev=16f35a2c881b815a2b6cdfd6687988e84f8447d8#16f35a2c881b815a2b6cdfd6687988e84f8447d8 |  |
 | xkbcommon | 0.8.0 | registry+https://github.com/rust-lang/crates.io-index | 8d66ca9352cbd4eecbbc40871d8a11b4ac8107cfc528a6e14d7c19c69d0e1ac9 |
@@ -607,17 +617,17 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | y4m | 0.8.0 | registry+https://github.com/rust-lang/crates.io-index | 7a5a4b21e1a62b67a2970e6831bc091d7b87e119e7f9791aef9702e3bef04448 |
 | yaml_serde | 0.10.7 | registry+https://github.com/rust-lang/crates.io-index | 33b729a08a9a6be689bbad3e2bf8015926db54b6622cc89c3a5f7dc174b9e918 |
 | yazi | 0.2.2 | registry+https://github.com/rust-lang/crates.io-index | ac366ea532fa8ee6a992cec9dea525b1dc284e69702f36c2ab5fbebadc81ec86 |
-| yeslogic-fontconfig-sys | 6.0.1 | registry+https://github.com/rust-lang/crates.io-index | 1d8b8abf912b9a29ff112e1671c97c33636903d13a69712037190e6805af4f76 |
+| yeslogic-fontconfig-sys | 6.0.2 | registry+https://github.com/rust-lang/crates.io-index | b2232035104db97d8ded0e24a20d6ba61a0f904e5830d437f411d9a499336224 |
 | yoke | 0.8.4 | registry+https://github.com/rust-lang/crates.io-index | 417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3 |
 | yoke-derive | 0.8.4 | registry+https://github.com/rust-lang/crates.io-index | ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71 |
 | zbus | 5.19.0 | registry+https://github.com/rust-lang/crates.io-index | 5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907 |
-| zbus | 6.5.0 | registry+https://github.com/rust-lang/crates.io-index | 9a7f9f5dd97fa527c1202ba1cb35d48e07f77d4de8542317c854f7aef22b0668 |
+| zbus | 6.8.0 | registry+https://github.com/rust-lang/crates.io-index | 9aefdaeb64fd23280fd64bb0a13426ee68489806517c05b2702156b0c7199882 |
 | zbus-lockstep | 0.5.2 | registry+https://github.com/rust-lang/crates.io-index | 6998de05217a084b7578728a9443d04ea4cd80f2a0839b8d78770b76ccd45863 |
 | zbus-lockstep-macros | 0.5.2 | registry+https://github.com/rust-lang/crates.io-index | 10da05367f3a7b7553c8cdf8fa91aee6b64afebe32b51c95177957efc47ca3a0 |
 | zbus_macros | 5.19.0 | registry+https://github.com/rust-lang/crates.io-index | 2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40 |
-| zbus_macros | 6.5.0 | registry+https://github.com/rust-lang/crates.io-index | 2f5aa7f2c4ea81b7ccfb26bafefdb4d1a44dd9d4f82c8426173a3727311743e4 |
+| zbus_macros | 6.8.0 | registry+https://github.com/rust-lang/crates.io-index | 1dfa059ddc1df07102fa4990cce0fa04b784ed11da0633e4ef77b0fdf088b9e8 |
 | zbus_names | 4.3.5 | registry+https://github.com/rust-lang/crates.io-index | 812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd |
-| zbus_utils | 6.1.0 | registry+https://github.com/rust-lang/crates.io-index | af55e52da295311b368c45bcae221f020e28e97a2420360170ce389218e76ec7 |
+| zbus_utils | 6.2.0 | registry+https://github.com/rust-lang/crates.io-index | 7b180774785a9d3ae6695dbf0d0baac91eb4facef62f7be0007d3e3965d86fc6 |
 | zbus_xml | 5.2.1 | registry+https://github.com/rust-lang/crates.io-index | d1586c021a01ca0a9216dcd874e546382e156a5cbab5fab6cb5f10087e22682a |
 | zcheapstr | 1.4.0 | registry+https://github.com/rust-lang/crates.io-index | 2da34e7164b75d803c3197b86e6cf61b874106fbd472c5082575a8bc5fbd0907 |
 | zed-font-kit | 0.14.1-zed | git+https://github.com/zed-industries/font-kit?rev=94b0f28166665e8fd2f53ff6d268a14955c82269#94b0f28166665e8fd2f53ff6d268a14955c82269 |  |
@@ -633,14 +643,16 @@ This bundled notice is generated from Cargo.lock. Review crate license metadata 
 | zerotrie | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index | 4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f |
 | zerovec | 0.11.9 | registry+https://github.com/rust-lang/crates.io-index | f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40 |
 | zerovec-derive | 0.11.7 | registry+https://github.com/rust-lang/crates.io-index | c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a |
-| zlib-rs | 0.6.9 | registry+https://github.com/rust-lang/crates.io-index | aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac |
+| zgvariant | 2.0.0 | registry+https://github.com/rust-lang/crates.io-index | 5576e785f58266b3c26ef3b35d5914991981226733376d8ce34d185c0fccb240 |
+| zgvariant_derive | 2.0.0 | registry+https://github.com/rust-lang/crates.io-index | bd6ca94bb7097734710aa30f08cc9979045b220e743ca3a5d6cda1bed58396e9 |
+| zlib-rs | 0.6.10 | registry+https://github.com/rust-lang/crates.io-index | 7e4ed0bf7436019eef56a2c8f4a7a7b420b63852ef94040b93a82877682feb14 |
 | zmij | 1.0.23 | registry+https://github.com/rust-lang/crates.io-index | 29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b |
-| zruntime | 0.2.4 | registry+https://github.com/rust-lang/crates.io-index | ac67096b97c00742108c4674db6bb6178adb78c4b66a506b0e4a7a9593aa5d9e |
-| ztracing | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| ztracing_macro | 0.1.0 | git+https://github.com/zed-industries/zed?rev=610ea4b8de1c6e887f03563f067278002f41256e#610ea4b8de1c6e887f03563f067278002f41256e |  |
-| zune-core | 0.5.3 | registry+https://github.com/rust-lang/crates.io-index | d56377fd46368984a170bc5aac5567e52ca5da874caa60bea39fcbca78fb658b |
-| zune-inflate | 0.2.54 | registry+https://github.com/rust-lang/crates.io-index | 73ab332fe2f6680068f3582b16a24f90ad7096d5d39b974d1c0aff0125116f02 |
-| zune-jpeg | 0.5.15 | registry+https://github.com/rust-lang/crates.io-index | 27bc9d5b815bc103f142aa054f561d9187d191692ec7c2d1e2b4737f8dbd7296 |
+| zocket | 0.2.1 | registry+https://github.com/rust-lang/crates.io-index | 5c1011bb7a399425406a26c6f596feccb54832e0aa26faec7281561a5c514cc1 |
+| zoter | 0.3.0 | registry+https://github.com/rust-lang/crates.io-index | f443372a23cd604c033c0ada0ac496fab76f72d77bc994ab6a25b71a293bb71b |
+| zruntime | 0.2.5 | registry+https://github.com/rust-lang/crates.io-index | 48c0667dd8e1db295f4b839a567215743351653ab1668026f47bf8ebc848eb23 |
+| zune-core | 0.5.5 | registry+https://github.com/rust-lang/crates.io-index | 3514e5fd6f1c692bc739bae3db0800e91556c305919b06c4d757f69be1da4453 |
+| zune-inflate | 0.2.55 | registry+https://github.com/rust-lang/crates.io-index | 486bacec05a987e052652dcf937e695b83e3920e19c02e01836b2d2dc561eac9 |
+| zune-jpeg | 0.5.17 | registry+https://github.com/rust-lang/crates.io-index | 6eb1cee40a2340f6da285a47e41ff72a40a3a62b23ded56a1612683014489165 |
 | zvariant | 5.15.1 | registry+https://github.com/rust-lang/crates.io-index | 80bf6d6cd6a4b601acb64cfb8284cdc643fcfa75ef26ae3c46ec8aa4e8a1fbb7 |
 | zvariant_derive | 5.15.1 | registry+https://github.com/rust-lang/crates.io-index | ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d |
 | zvariant_utils | 4.2.0 | registry+https://github.com/rust-lang/crates.io-index | bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3 |

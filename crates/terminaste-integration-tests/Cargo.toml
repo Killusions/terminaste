@@ -5,11 +5,10 @@ edition.workspace = true
 license.workspace = true
 authors.workspace = true
 repository.workspace = true
-homepage.workspace = true
 readme.workspace = true
 publish = false
 
-[dependencies]
+[dev-dependencies]
 crossbeam-channel.workspace = true
 terminaste-pty = { path = "../terminaste-pty", version = "0.2.3" }
 terminaste-settings = { path = "../terminaste-settings", version = "0.2.3" }

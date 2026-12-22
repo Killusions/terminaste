@@ -18,7 +18,6 @@ edition = "2021"
 license = "MIT"
 authors = ["terminaste contributors"]
 repository = "https://github.com/Killusions/terminaste"
-homepage = "https://github.com/Killusions/terminaste"
 readme = "README.md"
 keywords = ["terminal", "shell", "zsh", "macos"]
 categories = ["command-line-utilities", "development-tools"]
@@ -28,15 +27,15 @@ anyhow = "1.0.105"
 base64 = "0.23.1"
 crossbeam-channel = "0.5.17"
 directories = "6.0.0"
-gpui = { git = "https://github.com/zed-industries/zed", rev = "610ea4b8de1c6e887f03563f067278002f41256e" }
-gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "610ea4b8de1c6e887f03563f067278002f41256e", features = ["runtime_shaders", "font-kit", "wayland", "x11"] }
+gpui = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+gpui_platform = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa", default-features = false, features = ["runtime_shaders", "font-kit", "wayland", "x11"] }
 image = { version = "0.25.10", default-features = false, features = ["png"] }
 portable-pty = "0.9.0"
 schemars = { version = "1.2.3", features = ["preserve_order"] }
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
 toml = "1.2.3"
-unicode-segmentation = "1.13.3"
+unicode-segmentation = "1.14.0"
 unicode-width = "0.2.3"
 uuid = { version = "1.29.3", features = ["v4", "serde"] }
 yaml_serde = "0.10.7"
