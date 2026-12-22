@@ -20,4 +20,4 @@ serde_json.workspace = true
 uuid.workspace = true
 
 [dev-dependencies]
-terminaste-core = { path = "../terminaste-core", version = "0.2.3" }
+terminaste-core = { path = "../terminaste-core", version = "0.2.4" }

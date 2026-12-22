@@ -4853,7 +4853,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-app"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "gpui",
  "gpui_platform",
@@ -4863,14 +4863,14 @@ dependencies = [
 
 [[package]]
 name = "terminaste-completion"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "terminaste-core"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "serde",
  "unicode-width",
@@ -4879,7 +4879,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-integration-tests"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "crossbeam-channel",
  "terminaste-pty",
@@ -4889,7 +4889,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-pty"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "anyhow",
  "base64",
@@ -4903,7 +4903,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-settings"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "anyhow",
  "directories",
@@ -4916,7 +4916,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-tools"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "anyhow",
  "image",
@@ -4927,7 +4927,7 @@ dependencies = [
 
 [[package]]
 name = "terminaste-ui"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "anyhow",
  "base64",
