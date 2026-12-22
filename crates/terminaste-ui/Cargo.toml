@@ -22,4 +22,5 @@ terminaste-core = { path = "../terminaste-core", version = "0.2.2" }
 terminaste-pty = { path = "../terminaste-pty", version = "0.2.2" }
 terminaste-settings = { path = "../terminaste-settings", version = "0.2.2" }
 uuid.workspace = true
+unicode-segmentation.workspace = true
 unicode-width.workspace = true

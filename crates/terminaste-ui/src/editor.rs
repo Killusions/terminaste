@@ -1,7 +1,8 @@
 use std::ops::Range;
 
 use gpui::{App, Bounds, Context, EntityInputHandler, Pixels, Point, UTF16Selection, Window};
-use unicode_width::UnicodeWidthChar;
+use unicode_segmentation::UnicodeSegmentation;
+use unicode_width::UnicodeWidthStr;
 
 use super::view::TerminalWindow;
 
@@ -9,6 +10,7 @@ use super::view::TerminalWindow;
 pub(super) struct CommandEditorState {
     pub text: String,
     pub cursor: usize,
+    preferred_column: Option<f32>,
     pub selection_anchor: Option<usize>,
     pub preedit: String,
     pub marked_range: Option<Range<usize>>,
@@ -28,6 +30,7 @@ impl CommandEditorState {
         self.cursor
     }
     pub fn set_text(&mut self, text: String) {
+        self.preferred_column = None;
         self.text = text;
         self.cursor = self.text.len();
         self.selection_anchor = None;
@@ -45,6 +48,7 @@ impl CommandEditorState {
         self.selection_range().map(|range| &self.text[range])
     }
     pub fn select_all(&mut self) {
+        self.preferred_column = None;
         self.selection_anchor = Some(0);
         self.cursor = self.text.len();
     }
@@ -55,6 +59,7 @@ impl CommandEditorState {
     pub fn replace(&mut self, range: Range<usize>, value: &str) {
         let start = self.clamp_index(range.start);
         let end = self.clamp_index(range.end).max(start);
+        self.preferred_column = None;
         self.text.replace_range(start..end, value);
         self.cursor = start + value.len();
         self.selection_anchor = None;
@@ -102,7 +107,7 @@ impl CommandEditorState {
     pub fn move_home(&mut self, selecting: bool) {
         self.move_cursor(
             self.text[..self.cursor]
-                .rfind('\n')
+                .rfind(['\n', '\r'])
                 .map_or(0, |index| index + 1),
             selecting,
         );
@@ -110,12 +115,13 @@ impl CommandEditorState {
     pub fn move_end(&mut self, selecting: bool) {
         self.move_cursor(
             self.text[self.cursor..]
-                .find('\n')
+                .find(['\n', '\r'])
                 .map_or(self.text.len(), |index| self.cursor + index),
             selecting,
         );
     }
     pub fn move_cursor(&mut self, index: usize, selecting: bool) {
+        self.preferred_column = None;
         if selecting {
             self.selection_anchor.get_or_insert(self.cursor);
         } else {
@@ -127,10 +133,13 @@ impl CommandEditorState {
         self.move_cursor(index, selecting);
     }
     pub fn select_word_at(&mut self, index: usize) {
+        self.preferred_column = None;
         let index = self.clamp_index(index);
         let start = self.text[..index]
-            .rfind(|ch: char| ch.is_whitespace())
-            .map_or(0, |index| index + 1);
+            .char_indices()
+            .rev()
+            .find(|(_, ch)| ch.is_whitespace())
+            .map_or(0, |(index, ch)| index + ch.len_utf8());
         let end = self.text[index..]
             .find(char::is_whitespace)
             .map_or(self.text.len(), |offset| index + offset);
@@ -143,7 +152,7 @@ impl CommandEditorState {
         self.selection_anchor = Some(self.cursor);
         self.move_end(true);
         if self.cursor < self.text.len() {
-            self.cursor += 1;
+            self.cursor = next_boundary(&self.text, self.cursor);
         }
     }
     pub fn clamp_index(&self, index: usize) -> usize {
@@ -157,15 +166,15 @@ impl CommandEditorState {
 
 fn previous_boundary(text: &str, index: usize) -> usize {
     text[..index]
-        .char_indices()
+        .grapheme_indices(true)
         .next_back()
         .map_or(0, |(index, _)| index)
 }
 fn next_boundary(text: &str, index: usize) -> usize {
     text[index..]
-        .chars()
+        .graphemes(true)
         .next()
-        .map_or(text.len(), |ch| index + ch.len_utf8())
+        .map_or(text.len(), |ch| index + ch.len())
 }
 
 #[derive(Clone, Default)]
@@ -198,17 +207,39 @@ impl InputLayout {
     }
     pub fn move_row(&self, editor: &mut CommandEditorState, delta: isize, selecting: bool) -> bool {
         let current = self.point_for(editor.cursor);
+        if self.cell_width <= gpui::px(0.) {
+            return false;
+        }
+        let column = editor
+            .preferred_column
+            .unwrap_or((current.x - self.bounds.origin.x) / self.cell_width);
         let target = Point {
-            x: current.x,
-            y: current.y + self.line_height * delta as f32,
+            x: self.bounds.origin.x + self.cell_width * column,
+            y: current.y + self.line_height * (delta as f32 + 0.5),
         };
         let index = self.index_at(target);
-        if self.point_for(index).y == current.y {
+        if index > editor.text.len() || self.point_for(index).y == current.y {
             return false;
         }
         editor.move_cursor(index, selecting);
+        editor.preferred_column = Some(column);
         true
     }
+}
+
+fn advance(cluster: &str, column: usize, columns: usize) -> usize {
+    if cluster == "\t" {
+        (8 - column % 8).min(columns.saturating_sub(column).max(1))
+    } else {
+        cluster.width()
+    }
+}
+
+pub(super) fn first_visible(previous: usize, cursor: usize, visible: usize, total: usize) -> usize {
+    previous
+        .min(cursor)
+        .min(total.saturating_sub(visible))
+        .max((cursor + 1).saturating_sub(visible))
 }
 
 pub(super) fn wrapped_rows(text: &str, columns: usize) -> Vec<Range<usize>> {
@@ -216,20 +247,19 @@ pub(super) fn wrapped_rows(text: &str, columns: usize) -> Vec<Range<usize>> {
     let mut rows = Vec::new();
     let mut start = 0;
     let mut width = 0;
-    for (index, ch) in text.char_indices() {
-        if ch == '\n' {
+    for (index, ch) in text.grapheme_indices(true) {
+        if matches!(ch, "\n" | "\r\n" | "\r") {
             rows.push(start..index);
-            start = index + 1;
+            start = index + ch.len();
             width = 0;
             continue;
         }
-        let advance = ch.width().unwrap_or(0);
-        if width > 0 && width + advance > columns {
+        if width > 0 && width + advance(ch, width, columns) > columns {
             rows.push(start..index);
             start = index;
             width = 0;
         }
-        width += advance;
+        width += advance(ch, width, columns);
     }
     rows.push(start..text.len());
     rows
@@ -374,7 +404,10 @@ impl EntityInputHandler for TerminalWindow {
         _: &mut Context<Self>,
     ) -> Option<usize> {
         let editor = self.input_editor()?;
-        Some(to_utf16(editor.text(), self.input_layout.index_at(point)))
+        Some(to_utf16(
+            editor.text(),
+            editor.clamp_index(self.input_layout.index_at(point)),
+        ))
     }
 }
 
@@ -392,17 +425,24 @@ pub(super) fn paint_input(
         style,
         InputDisplay {
             focused,
-            scroll_to: None,
-            preview: None,
+            ..Default::default()
         },
         window,
         cx,
     )
 }
 
+#[derive(Clone, Copy, Default)]
+pub(super) struct Viewport {
+    pub columns: usize,
+    pub first: usize,
+    pub visible: usize,
+}
+
 #[derive(Default)]
 pub(super) struct InputDisplay<'a> {
     pub focused: bool,
+    pub viewport: Option<Viewport>,
     pub scroll_to: Option<usize>,
     pub preview: Option<&'a str>,
 }
@@ -428,16 +468,22 @@ pub(super) fn paint_editor(
         theme,
         drop_background_if_readable: _,
     } = style.clone();
-    let rows = wrapped_rows(text, (bounds.size.width / cell.width).floor() as usize);
+    let columns = display.viewport.map_or_else(
+        || ((bounds.size.width / cell.width).floor() as usize).max(1),
+        |viewport| viewport.columns,
+    );
+    let rows = wrapped_rows(text, columns);
     let cursor_row = rows
         .iter()
         .rposition(|range| range.start <= display.scroll_to.unwrap_or(cursor))
         .unwrap_or(0);
     let visible = (bounds.size.height / cell.height).floor().max(1.0) as usize;
-    let first = if focused || display.scroll_to.is_some() {
-        cursor_row.saturating_sub(visible - 1)
+    let (first, visible) = if let Some(Viewport { first, visible, .. }) = display.viewport {
+        (first, visible)
+    } else if focused || display.scroll_to.is_some() {
+        (cursor_row.saturating_sub(visible - 1), visible)
     } else {
-        0
+        (0, visible)
     };
     let mut layout = InputLayout {
         bounds,
@@ -449,64 +495,100 @@ pub(super) fn paint_editor(
         let origin =
             bounds.origin + gpui::point(gpui::px(0.), cell.height * (row as f32 - first as f32));
         let text = &text[range.clone()];
-        let mut x = origin.x;
-        for (index, ch) in text.char_indices() {
+        let mut column = 0;
+        let visible_row = row >= first && row < first + visible;
+        let mut run_start = None;
+        let paint = |start: usize, end: usize, x: Pixels, window: &mut Window, cx: &mut App| {
+            let fragment = &text[start..end];
+            let color = if ghost_start.is_some_and(|offset| range.start + start >= offset) {
+                theme.muted
+            } else {
+                theme.text
+            };
+            let run = gpui::TextRun {
+                len: fragment.len(),
+                font: font.clone(),
+                color,
+                background_color: None,
+                underline: None,
+                strikethrough: None,
+            };
+            let line = window.text_system().shape_line(
+                fragment.to_owned().into(),
+                font_size,
+                &[run],
+                Some(cell.width),
+            );
+            let _ = line.paint(
+                gpui::point(x, origin.y),
+                cell.height,
+                gpui::TextAlign::Left,
+                None,
+                window,
+                cx,
+            );
+        };
+        let mut fragments = Vec::new();
+        for (index, cluster) in text.grapheme_indices(true) {
+            let x = origin.x + cell.width * column as f32;
             layout
                 .positions
                 .push((range.start + index, gpui::point(x, origin.y)));
-            x += cell.width * ch.width().unwrap_or(0) as f32;
+            let width = advance(cluster, column, columns);
+            column += width;
+            if visible_row {
+                if width != 1 || cluster == "\t" || ghost_start == Some(range.start + index) {
+                    if let Some((start, left)) = run_start.take() {
+                        fragments.push((start, index, left));
+                    }
+                }
+                if cluster != "\t" {
+                    if width == 1 {
+                        run_start.get_or_insert((index, x));
+                    } else {
+                        fragments.push((index, index + cluster.len(), x));
+                    }
+                }
+            }
         }
-        layout.positions.push((range.end, gpui::point(x, origin.y)));
-        if row < first || row >= first + visible {
+        if let Some((start, left)) = run_start {
+            fragments.push((start, text.len(), left));
+        }
+        let end_point = gpui::point(origin.x + cell.width * column as f32, origin.y);
+        if rows.get(row + 1).is_none_or(|next| next.start != range.end) {
+            layout.positions.push((range.end, end_point));
+        }
+        if !visible_row {
             continue;
         }
+        let row_point = |index| {
+            if index == range.end {
+                end_point
+            } else {
+                layout.point_for(index)
+            }
+        };
         if let Some(selection) = editor.selection_range() {
             let start = selection.start.max(range.start);
             let end = selection.end.min(range.end);
             if start < end {
                 let a = layout.point_for(start);
-                let b = layout.point_for(end);
+                let b = row_point(end);
                 window.paint_quad(gpui::fill(
                     Bounds::new(a, gpui::size(b.x - a.x, cell.height)),
                     theme.selection,
                 ));
             }
         }
-        let normal_length = ghost_start.map_or(text.len(), |start| {
-            start.saturating_sub(range.start).min(text.len())
-        });
-        let text_run = |len, color| gpui::TextRun {
-            len,
-            font: font.clone(),
-            color,
-            background_color: None,
-            underline: None,
-            strikethrough: None,
-        };
-        let runs = [
-            text_run(normal_length, theme.text),
-            text_run(text.len() - normal_length, theme.muted),
-        ];
-        let runs = if normal_length == text.len() {
-            &runs[..1]
-        } else if normal_length == 0 {
-            &runs[1..]
-        } else {
-            &runs[..]
-        };
-        let line = window.text_system().shape_line(
-            text.to_owned().into(),
-            font_size,
-            runs,
-            Some(cell.width),
-        );
-        let _ = line.paint(origin, cell.height, gpui::TextAlign::Left, None, window, cx);
+        for (start, end, left) in fragments {
+            paint(start, end, left, window, cx);
+        }
         if let Some(marked) = &editor.marked_range {
             let start = marked.start.max(range.start);
             let end = marked.end.min(range.end);
             if start < end {
                 let a = layout.point_for(start);
-                let b = layout.point_for(end);
+                let b = row_point(end);
                 window.paint_quad(gpui::fill(
                     Bounds::new(
                         a + gpui::point(gpui::px(0.), cell.height - gpui::px(1.)),
@@ -520,7 +602,11 @@ pub(super) fn paint_editor(
     if focused {
         window.paint_quad(gpui::fill(
             Bounds::new(
-                layout.point_for(cursor),
+                {
+                    let mut caret = layout.point_for(cursor);
+                    caret.x = caret.x.min(bounds.right() - gpui::px(1.));
+                    caret
+                },
                 gpui::size(gpui::px(1.), cell.height),
             ),
             theme.text,
@@ -535,4 +621,97 @@ pub(super) fn preview_prefix(text: &str, preview: &str) -> usize {
         .take_while(|(a, b)| a == b)
         .map(|(ch, _)| ch.len_utf8())
         .sum()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use gpui::{point, px};
+
+    fn rows(text: &str, columns: usize) -> Vec<&str> {
+        wrapped_rows(text, columns)
+            .into_iter()
+            .map(|range| &text[range])
+            .collect()
+    }
+
+    #[test]
+    fn exact_fit_and_explicit_breaks_are_distinct() {
+        assert_eq!(rows("", 0), [""]);
+        assert_eq!(rows("abcd", 4), ["abcd"]);
+        assert_eq!(rows("abcdX", 4), ["abcd", "X"]);
+        assert_eq!(rows("abcd\r\n\nX\n", 4), ["abcd", "", "X", ""]);
+        assert_eq!(rows("a\tb", 8), ["a\t", "b"]);
+        assert_eq!(rows("a\tb", 9), ["a\tb"]);
+    }
+
+    #[test]
+    fn resize_preserves_graphemes_and_content() {
+        let text = "e\u{301}東京👩‍💻xyz";
+        assert_eq!(rows(text, 3), ["e\u{301}東", "京", "👩‍💻x", "yz"]);
+        assert_eq!(rows(text, 1), ["e\u{301}", "東", "京", "👩‍💻", "x", "y", "z"]);
+        for columns in 0..80 {
+            assert_eq!(rows(text, columns).concat(), text);
+        }
+    }
+
+    #[test]
+    fn cursor_and_deletion_keep_clusters_intact() {
+        let mut editor = CommandEditorState::new();
+        editor.set_text("a\u{301}👩‍💻🇨🇭".into());
+        editor.move_left(true);
+        assert_eq!(editor.selected_text(), Some("🇨🇭"));
+        editor.backspace();
+        editor.backspace();
+        assert_eq!(editor.text(), "a\u{301}");
+        editor.move_left(false);
+        editor.delete_forward();
+        assert_eq!(editor.text(), "");
+        editor.set_text("one\u{3000}two\r\nthree".into());
+        editor.select_word_at(7);
+        assert_eq!(editor.selected_text(), Some("two"));
+        editor.select_line_at(7);
+        assert_eq!(editor.selected_text(), Some("one\u{3000}two\r\n"));
+    }
+
+    #[test]
+    fn viewport_only_scrolls_when_necessary() {
+        assert_eq!(first_visible(0, 5, 6, 14), 0);
+        assert_eq!(first_visible(0, 6, 6, 14), 1);
+        assert_eq!(first_visible(8, 10, 6, 14), 8);
+        assert_eq!(first_visible(8, 7, 6, 14), 7);
+        assert_eq!(first_visible(8, 2, 3, 3), 0);
+        assert_eq!(first_visible(0, 4, 1, 5), 4);
+    }
+
+    #[test]
+    fn vertical_selection_restores_column_across_short_rows() {
+        for size in [6., 8.25, 13.7, 32.] {
+            let mut editor = CommandEditorState::new();
+            editor.set_text("abc\nx\nabc".into());
+            let mut layout = InputLayout {
+                line_height: px(size * 1.7),
+                cell_width: px(size),
+                ..Default::default()
+            };
+            for (row, range) in wrapped_rows(editor.text(), 3).into_iter().enumerate() {
+                for (column, offset) in (range.start..=range.end).enumerate() {
+                    layout.positions.push((
+                        offset,
+                        point(
+                            layout.cell_width * column as f32,
+                            layout.line_height * row as f32,
+                        ),
+                    ));
+                }
+            }
+            assert!(!layout.move_row(&mut editor, 1, false));
+            assert!(layout.move_row(&mut editor, -1, true));
+            assert_eq!(editor.cursor, 5);
+            assert!(layout.move_row(&mut editor, -1, true));
+            assert_eq!(editor.cursor, 3);
+            assert_eq!(editor.selected_text(), Some("\nx\nabc"));
+            assert!(!layout.move_row(&mut editor, -1, true));
+        }
+    }
 }

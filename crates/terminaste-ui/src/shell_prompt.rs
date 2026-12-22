@@ -36,11 +36,15 @@ impl PromptLayout {
             let right = snapshot_text(right, columns);
             suffix.extend(right);
         }
+        let prompt_budget = columns.saturating_sub(columns.min(4));
+        if prefix.len() + suffix.len() > prompt_budget {
+            suffix.clear();
+        }
         let mut header =
             snapshot.cells[first.min(snapshot.cursor_row)..snapshot.cursor_row].to_vec();
         let mut prefix = trim_prefix(
             prefix,
-            columns.saturating_sub(suffix.len()).max(1),
+            prompt_budget.saturating_sub(suffix.len()).max(1),
             &mut header,
         );
         if header.len() > max_rows {
@@ -49,7 +53,7 @@ impl PromptLayout {
         for row in &mut header {
             align_right_section(row, columns);
         }
-        prefix.truncate(columns.saturating_sub(suffix.len()).max(1));
+        prefix.truncate(prompt_budget.saturating_sub(suffix.len()));
         Self {
             header,
             prefix,

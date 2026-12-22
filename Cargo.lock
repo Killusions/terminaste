@@ -4852,6 +4852,7 @@ dependencies = [
  "terminaste-core",
  "terminaste-pty",
  "terminaste-settings",
+ "unicode-segmentation",
  "unicode-width",
  "uuid",
 ]

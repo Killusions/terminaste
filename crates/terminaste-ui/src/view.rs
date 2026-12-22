@@ -126,6 +126,8 @@ impl SettingsCategory {
 }
 
 struct PaneView {
+    viewport: editor::Viewport,
+    editor_layout: InputLayout,
     history: ScrollHandle,
     history_list: ListState,
     history_count: usize,
@@ -141,6 +143,8 @@ struct PaneView {
 impl Default for PaneView {
     fn default() -> Self {
         Self {
+            viewport: editor::Viewport::default(),
+            editor_layout: InputLayout::default(),
             history: ScrollHandle::default(),
             history_list: ListState::new(0, ListAlignment::Bottom, px(180.)),
             history_count: 0,
@@ -796,8 +800,8 @@ impl TerminalWindow {
                     let delta = if key == "up" { -1 } else { 1 };
                     if !pane.completions.is_empty() {
                         pane.move_completion(key == "up");
-                    } else if pane.surface.completion_request.is_none()
-                        && !layout.move_row(&mut pane.editor, delta, modifiers.shift)
+                    } else if !layout.move_row(&mut pane.editor, delta, modifiers.shift)
+                        && (pane.surface.completion_request.is_none() || pane.ghost_history_request)
                         && !modifiers.shift
                     {
                         if pane.surface.input_bridge || pane.surface.query_bridge {
@@ -1119,25 +1123,31 @@ impl TerminalWindow {
         if interactive {
             return self.render_grid(id, window, cx);
         }
-        let prompt = PromptLayout::new(
-            pane,
-            usize::from(cols),
-            ((available.height / cell.height) as usize / 4).max(1),
-        );
-        let editor_columns = usize::from(cols)
+        let max_rows =
+            (((f32::from(available.height) * 0.5 - 10.) / f32::from(cell.height)).floor() as usize)
+                .max(1);
+        let input_columns = (((available.width - px(20.)) / cell.width).floor() as usize).max(1);
+        let prompt = PromptLayout::new(pane, input_columns, (max_rows / 2).min(max_rows - 1));
+        let columns = input_columns
             .saturating_sub(prompt.prefix.len() + prompt.suffix.len())
             .max(1);
         let preview = pane.completion_preview();
-        let editor_rows = wrapped_rows(
-            preview.as_deref().unwrap_or(pane.editor.text()),
-            editor_columns,
-        )
-        .len()
-        .min(6);
-        let input_height = ((prompt.header.len() + editor_rows) as f32 * f32::from(cell.height)
-            + 10.)
-            .min(f32::from(available.height) * 0.5)
-            .max(f32::from(cell.height) + 10.);
+        let ranges = wrapped_rows(preview.as_deref().unwrap_or(pane.editor.text()), columns);
+        let cursor = preview.as_deref().map_or(pane.editor.cursor, |text| {
+            editor::preview_prefix(pane.editor.text(), text).min(pane.editor.cursor)
+        });
+        let cursor_row = ranges
+            .partition_point(|range| range.start <= cursor)
+            .saturating_sub(1);
+        let visible = ranges.len().min(6).min(max_rows - prompt.header.len());
+        let previous = self.pane_views.entry(id).or_default().viewport.first;
+        let first = editor::first_visible(previous, cursor_row, visible, ranges.len());
+        let viewport = editor::Viewport {
+            columns,
+            first,
+            visible,
+        };
+        let input_height = (prompt.header.len() + visible) as f32 * f32::from(cell.height) + 10.;
         let block_count = pane.model.command_block_count();
         let focused_block = pane.block_focus.focused().map(|focus| focus.block_id);
         let completions = pane.completions.clone();
@@ -1158,6 +1168,7 @@ impl TerminalWindow {
         let show_input = pane.active_command.is_none() || !pending_view;
         let status = pane.pty.is_none().then(|| pane.status.clone());
         let state = self.pane_views.entry(id).or_default();
+        state.viewport = viewport;
         let output_columns = ((available.width - px(24.)) / cell.width).floor().max(1.) as usize;
         if state.output_columns != output_columns {
             state.output_columns = output_columns;
@@ -1288,7 +1299,7 @@ impl TerminalWindow {
                     MouseButton::Left,
                     cx.listener(move |this, event: &gpui::MouseDownEvent, window, cx| {
                         this.focus_pane(id, window, cx);
-                        let index = this.input_layout.index_at(event.position);
+                        let index = this.pane_views[&id].editor_layout.index_at(event.position);
                         if let Some(pane) = this.app.pane_mut(id) {
                             pane.focus_input();
                             if event.click_count >= 3 {
@@ -1374,6 +1385,7 @@ impl TerminalWindow {
         active: bool,
         cx: &Context<Self>,
     ) -> impl IntoElement {
+        let viewport = self.pane_views[&id].viewport;
         let view = cx.entity();
         let font = self.font.clone();
         let font_size = px(self.app.loaded.settings.font.size);
@@ -1449,8 +1461,7 @@ impl TerminalWindow {
                             .find(|pane| pane.id == id)
                             .is_some_and(|pane| pane.block_focus.focused().is_none());
                     if let Some(editor) = editor {
-                        let columns =
-                            (editor_bounds.size.width / cell.width).floor().max(1.) as usize;
+                        let columns = viewport.columns;
                         let preview = editor_focused
                             .then(|| {
                                 view.read(cx).app.active_terminal().and_then(|pane| {
@@ -1464,6 +1475,7 @@ impl TerminalWindow {
                             editor_bounds,
                             &style,
                             InputDisplay {
+                                viewport: Some(viewport),
                                 focused: editor_focused,
                                 preview: preview.as_deref(),
                                 ..Default::default()
@@ -1478,8 +1490,13 @@ impl TerminalWindow {
                                 ElementInputHandler::new(editor_bounds, view.clone()),
                                 cx,
                             );
-                            view.update(cx, |this, _| this.input_layout = layout);
                         }
+                        view.update(cx, |this, _| {
+                            if editor_focused {
+                                this.input_layout = layout.clone();
+                            }
+                            this.pane_views.entry(id).or_default().editor_layout = layout;
+                        });
                     }
                 });
             },
