@@ -43,6 +43,7 @@ Apple-notarized, so remove quarantine after installing it:
 
 ```sh
 brew tap killusions/terminaste https://github.com/Killusions/terminaste
+brew trust --cask killusions/terminaste/terminaste
 brew install --cask killusions/terminaste/terminaste
 xattr -dr com.apple.quarantine /Applications/terminaste.app
 ```
